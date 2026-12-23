@@ -1,0 +1,11 @@
+split,model,n,correct,accuracy,publications,molecules
+random,CatBoost,16,14,0.875,3,22
+random,LightGBM,16,13,0.8125,3,22
+random,GNN,16,15,0.9375,3,22
+random,Hybrid,16,15,0.9375,3,22
+random,Consensus,16,14,0.875,3,22
+scaffold,CatBoost,16,16,1.0,3,22
+scaffold,LightGBM,16,13,0.8125,3,22
+scaffold,GNN,16,15,0.9375,3,22
+scaffold,Hybrid,16,15,0.9375,3,22
+scaffold,Consensus,16,15,0.9375,3,22

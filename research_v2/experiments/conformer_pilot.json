@@ -1,0 +1,31 @@
+{
+  "split": "scaffold",
+  "seed": 42,
+  "populations": {
+    "train": {
+      "eligible": 6059,
+      "sampled": 1200,
+      "retained": 1198
+    },
+    "validation": {
+      "eligible": 825,
+      "sampled": 200,
+      "retained": 199
+    },
+    "test": {
+      "eligible": 815,
+      "sampled": 250,
+      "retained": 250
+    }
+  },
+  "2D": {
+    "mae": 0.8606848409929948,
+    "rmse": 1.1527048144702727,
+    "r2": 0.7422995467500639
+  },
+  "2D+3D": {
+    "mae": 0.8444016013660239,
+    "rmse": 1.141134754718676,
+    "r2": 0.7474468245775117
+  }
+}

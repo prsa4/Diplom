@@ -1,0 +1,12 @@
+rdkit==2026.9.2
+numpy==2.4.6
+pandas==3.1.1
+scikit-learn==1.9.1
+joblib==1.6.0
+catboost==1.2.10
+xgboost==3.2.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+torch==2.11.0
+torch-geometric==2.8.1
+pytest==9.2.0

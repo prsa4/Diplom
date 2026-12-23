@@ -1,0 +1,610 @@
+source_id,source_quality_flag
+A-4,pH
+A-19,Multi-constituent substance
+A-28,pH
+A-30,pH
+A-38,Cosolvent
+A-45,Unstable
+A-48,Cosolvent
+A-49,pH
+A-50,pH
+A-68,pH
+A-69,Unstable
+A-75,Cosolvent
+A-80,pH
+A-115,pH
+A-117,pH
+A-125,pH
+A-128,Cosolvent
+A-134,Cosolvent
+A-145,pH
+A-156,Unstable
+A-158,Cosolvent
+A-162,Cosolvent
+A-169,pH
+A-171,Unstable
+A-178,pH
+A-184,Multi-constituent substance
+A-189,pH
+A-192,pH
+A-196,pH
+A-203,pH
+A-216,Cosolvent
+A-219,Multi-constituent substance
+A-220,pH
+A-225,pH
+A-230,Multi-constituent substance
+A-251,Multi-constituent substance
+A-254,Multi-constituent substance
+A-271,Multi-constituent substance
+A-277,Multi-constituent substance
+A-293,Unstable
+A-300,pH
+A-307,Multi-constituent substance
+A-314,Prediction
+A-319,pH
+A-320,pH
+A-321,pH
+A-322,pH
+A-334,pH
+A-342,Unstable
+A-348,Unstable
+A-352,Unstable
+A-367,pH
+A-383,pH
+A-389,pH
+A-390,Multi-constituent substance
+A-396,pH
+A-405,Cosolvent
+A-416,pH
+A-432,pH
+A-434,Sanofi
+A-445,Multi-constituent substance
+A-452,Cosolvent
+A-468,pH
+A-476,pH
+A-500,pH
+A-523,Cosolvent
+A-547,Multi-constituent substance
+A-550,Multi-constituent substance
+A-554,pH
+A-569,pH
+A-576,Multi-constituent substance
+A-587,pH
+A-597,pH
+A-607,Cosolvent
+A-610,Cosolvent
+A-616,Cosolvent
+A-628,pH
+A-638,Cosolvent
+A-648,pH
+A-655,pH
+A-660,Cosolvent
+A-676,pH
+A-691,Unstable
+A-697,Cosolvent
+A-699,Cosolvent
+A-706,pH
+A-744,pH
+A-749,Unstable
+A-750,pH
+A-761,pH
+A-772,pH
+A-779,Unstable
+A-780,LoQ
+A-800,Cosolvent
+A-819,Multi-constituent substance
+A-831,pH
+A-844,pH
+A-855,pH
+A-888,LoD
+A-891,Cosolvent
+A-906,pH
+A-917,Unstable
+A-922,Unstable
+A-932,pH
+A-936,Multi-constituent substance
+A-959,pH
+A-972,pH
+A-974,pH
+A-990,Cosolvent
+A-993,pH
+A-1023,Cosolvent
+A-1035,Cosolvent
+A-1042,Cosolvent
+A-1076,Unstable
+A-1077,pH
+A-1097,pH
+A-1105,pH
+A-1112,Unstable
+A-1115,Multi-constituent substance
+A-1129,Multi-constituent substance
+A-1139,Unstable
+A-1140,pH
+A-1152,Cosolvent
+A-1179,Cosolvent
+A-1188,Cosolvent
+A-1219,Buffer
+A-1235,pH
+A-1239,pH
+A-1240,Cosolvent
+A-1259,Cosolvent
+A-1261,pH
+A-1280,pH
+A-1298,pH
+A-1315,pH
+A-1339,pH
+A-1346,pH
+A-1352,pH
+A-1354,Unstable
+A-1355,pH
+A-1404,Multi-constituent substance
+A-1415,Cosolvent
+A-1417,Multi-constituent substance
+A-1421,pH
+A-1423,pH
+A-1425,pH
+A-1431,pH
+A-1432,pH
+A-1444,Cosolvent
+A-1445,Multi-constituent substance
+A-1447,Unstable
+A-1452,pH
+A-1455,Multi-constituent substance
+A-1462,pH
+A-1483,Multi-constituent substance
+A-1494,pH
+A-1498,pH
+A-1505,Prediction
+A-1508,Unstable
+A-1523,pH
+A-1524,pH
+A-1539,pH
+A-1541,pH
+A-1547,pH
+A-1563,Multi-constituent substance
+A-1576,pH
+A-1588,Unstable
+A-1636,Cosolvent
+A-1651,pH
+A-1652,pH
+A-1676,Cosolvent
+A-1679,pH
+A-1689,pH
+A-1707,pH
+A-1710,Unstable
+A-1712,Ionization
+A-1716,Unstable
+A-1747,pH
+A-1748,Unstable
+A-1753,pH
+A-1762,pH
+A-1794,Cosolvent
+A-1798,pH
+A-1803,Multi-constituent substance
+A-1806,pH
+A-1808,pH
+A-1819,Cosolvent
+A-1827,Cosolvent
+A-1840,pH
+A-1843,pH
+A-1855,Multi-constituent substance
+A-1860,pH
+A-1876,Multi-constituent substance
+A-1878,Buffer
+A-1881,pH
+A-1886,Prediction
+A-1927,pH
+A-1931,Unstable
+A-1940,pH
+A-1949,Multi-constituent substance
+A-1959,Sanofi
+A-1984,Unstable
+A-1991,pH
+A-1995,Multi-constituent substance
+A-2000,Prediction
+A-2004,Prediction
+A-2063,pH
+A-2073,pH
+A-2077,Unstable
+A-2088,Multi-constituent substance
+A-2115,Unstable
+A-2132,Multi-constituent substance
+A-2135,Multi-constituent substance
+A-2137,pH
+A-2138,Multi-constituent substance
+A-2147,Multi-constituent substance
+A-2154,Multi-constituent substance
+A-2179,Prediction
+A-2184,Cosolvent
+A-2186,Cosolvent
+A-2190,Cosolvent
+A-2229,pH
+A-2240,Cosolvent
+A-2241,Cosolvent
+A-2253,Unstable
+A-2258,Multi-constituent substance
+A-2269,pH
+A-2272,Multi-constituent substance
+A-2273,Wrong compound
+A-2292,pH
+A-2294,Calibration in DMSO
+A-2299,pH
+A-2308,pH
+A-2319,Prediction
+A-2322,pH
+A-2324,Multi-constituent substance
+A-2346,pH
+A-2355,Multi-constituent substance
+A-2356,Cosolvent
+A-2362,pH
+A-2367,pH
+A-2378,pH
+A-2387,Multi-constituent substance
+A-2388,Cosolvent
+A-2390,pH
+A-2412,Cosolvent
+A-2413,Multi-constituent substance
+A-2425,Multi-constituent substance
+A-2436,pH
+A-2437,Multi-constituent substance
+A-2448,Multi-constituent substance
+A-2456,Multi-constituent substance
+A-2463,pH
+A-2470,pH
+A-2474,Multi-constituent substance
+A-2478,pH
+A-2479,Multi-constituent substance
+A-2484,LoQ
+A-2487,pH
+A-2488,pH
+A-2491,pH
+A-2495,pH
+A-2498,Multi-constituent substance
+A-2511,pH
+A-2512,Estimation
+A-2515,Multi-constituent substance
+A-2517,Estimation
+A-2528,Unstable
+A-2535,Buffer
+A-2537,Unstable
+A-2538,pH
+A-2540,pH
+A-2542,Multi-constituent substance
+A-2556,LoD
+A-2559,Prediction
+A-2563,LoQ
+A-2564,Multi-constituent substance
+A-2574,Prediction
+A-2577,LoD
+A-2579,Multi-constituent substance
+A-2580,Multi-constituent substance
+A-2583,pH
+A-2584,pH
+A-2586,pH
+A-2592,Multi-constituent substance
+A-2597,LoD
+A-2606,LoQ
+A-2613,Buffer
+A-2615,Cosolvent
+A-2621,Multi-constituent substance
+A-2622,Multi-constituent substance
+A-2624,Cosolvent
+A-2625,Multi-constituent substance
+A-2631,Multi-constituent substance
+A-2633,Unstable
+A-2641,LoD
+A-2651,LoD
+A-2656,Multi-constituent substance
+A-2657,Multi-constituent substance
+A-2666,Unstable
+A-2677,pH
+A-2684,Multi-constituent substance
+A-2687,Multi-constituent substance
+A-2692,LoD
+A-2696,pH
+A-2701,Multi-constituent substance
+A-2705,pH
+A-2706,pH
+A-2708,Multi-constituent substance
+A-2712,Cosolvent
+A-2713,Cosolvent
+A-2714,Multi-constituent substance
+A-2718,Multi-constituent substance
+A-2723,LoQ
+A-2725,Multi-constituent substance
+A-2733,pH
+A-2734,LoD
+A-2738,LoQ
+A-2739,LoQ
+A-2742,Multi-constituent substance
+A-2753,Multi-constituent substance
+A-2756,pH
+A-2771,Cosolvent
+A-2777,LoD
+A-2778,LoQ
+A-2781,pH
+A-2785,pH
+A-2788,LoQ
+A-2789,pH
+A-2790,LoD
+A-2792,LoQ
+A-2795,Multi-constituent substance
+A-2823,pH
+A-2824,pH
+A-2836,Unstable
+A-2840,Multi-constituent substance
+A-2845,pH
+A-2848,pH
+A-2854,pH
+A-2858,Solvent
+A-2859,pH
+A-2865,pH
+A-2871,pH
+A-2873,pH
+A-2879,Multi-constituent substance
+A-2889,Solvent
+A-2894,pH
+A-2907,pH
+A-2915,Solvent
+A-2917,pH
+A-2921,pH
+A-2925,pH
+A-2942,pH
+A-2943,pH
+A-2945,pH
+A-2959,Multi-constituent substance
+A-2976,pH
+A-2988,Cosolvent
+A-2993,pH
+A-3027,pH
+A-3030,Cosolvent
+A-3043,pH
+A-3064,Multi-constituent substance
+A-3067,pH
+A-3068,Prediction
+A-3075,pH
+A-3076,Multi-constituent substance
+A-3079,Cosolvent
+A-3086,Cosolvent
+A-3088,pH
+A-3099,pH
+A-3153,pH
+A-3159,pH
+A-3166,Solvent
+A-3168,pH
+A-3173,Solvent
+A-3174,pH
+A-3184,Solvent
+A-3185,Solvent
+A-3190,Unstable
+A-3195,Unstable
+A-3196,pH
+A-3197,pH
+A-3204,pH
+A-3212,pH
+A-3216,pH
+A-3232,Cosolvent
+A-3238,Multi-constituent substance
+A-3239,pH
+A-3240,pH
+A-3261,Solvent
+A-3284,Buffer
+A-3290,pH
+A-3296,Unstable
+A-3316,pH
+A-3344,pH
+A-3353,pH
+A-3360,Unstable
+A-3390,pH
+A-3393,pH
+A-3398,Unstable
+A-3399,pH
+A-3402,pH
+A-3409,Cosolvent
+A-3414,Multi-constituent substance
+A-3420,Solvent
+A-3437,Buffer
+A-3442,pH
+A-3459,Unstable
+A-3467,Cosolvent
+A-3477,Cosolvent
+A-3495,Cosolvent
+A-3500,pH
+A-3506,pH
+A-3514,pH
+A-3516,pH
+A-3518,pH
+A-3538,pH
+A-3543,pH
+A-3544,Cosolvent
+A-3547,pH
+A-3549,pH
+A-3555,Cosolvent
+A-3566,pH
+A-3596,Buffer
+A-3603,Cosolvent
+A-3605,Solvent
+A-3610,Solvent
+A-3617,Multi-constituent substance
+A-3623,pH
+A-3646,Solvent
+A-3647,Solvent
+A-3665,pH
+A-3678,Unstable
+A-3685,Ionization
+A-3708,Cosolvent
+A-3744,pH
+A-3771,Multi-constituent substance
+A-3778,pH
+A-3779,Cosolvent
+A-3825,pH
+A-3832,Solvent
+A-3847,pH
+A-3874,pH
+A-3880,Unstable
+A-3881,pH
+A-3882,Cosolvent
+A-3890,pH
+A-3900,pH
+A-3904,pH
+A-3910,pH
+A-3911,Multi-constituent substance
+A-3931,pH
+A-3961,Multi-constituent substance
+A-3965,pH
+A-3968,pH
+A-3976,pH
+A-3986,Buffer
+A-3988,pH
+A-3997,pH
+A-3998,pH
+A-4032,Cosolvent
+A-4034,pH
+A-4061,Cosolvent
+A-4064,pH
+A-4086,Buffer
+A-4092,pH
+A-4107,pH
+A-4126,Cosolvent
+A-4127,Multi-constituent substance
+A-4130,pH
+A-4132,pH
+A-4142,pH
+A-4145,pH
+A-4152,pH
+A-4153,pH
+A-4154,pH
+A-4162,pH
+A-4180,Cosolvent
+A-4192,pH
+A-4193,pH
+A-4204,pH
+A-4211,pH
+A-4221,Cosolvent
+A-4228,Cosolvent
+A-4236,Cosolvent
+A-4250,pH
+A-4254,pH
+A-4260,pH
+A-4264,Unstable
+A-4267,Cosolvent
+A-4274,Ionization
+A-4287,pH
+A-4291,pH
+A-4296,pH
+A-4308,pH
+A-4312,pH
+A-4322,pH
+A-4323,Cosolvent
+A-4349,pH
+A-4351,pH
+A-4353,Multi-constituent substance
+A-4356,pH
+A-4361,pH
+A-4372,Cosolvent
+A-4376,pH
+A-4393,Cosolvent
+A-4394,pH
+A-4396,pH
+A-4401,pH
+A-4405,pH
+A-4406,pH
+A-4407,Cosolvent
+A-4426,pH
+A-4427,Buffer
+A-4430,pH
+A-4437,pH
+A-4444,pH
+A-4483,Cosolvent
+A-4521,Cosolvent
+A-4558,Cosolvent
+A-4627,Unstable
+A-4730,Multi-constituent substance
+A-4839,Cosolvent
+A-4852,Multi-constituent substance
+A-4853,Multi-constituent substance
+A-4858,Multi-constituent substance
+A-4932,Multi-constituent substance
+A-4962,Multi-constituent substance
+A-5013,LoQ
+A-5053,Cosolvent
+A-5059,Solvent
+A-5095,pH
+A-5122,Cosolvent
+A-5130,Multi-constituent substance
+A-5135,Cosolvent
+A-5148,Cosolvent
+A-5164,Cosolvent
+A-5167,Cosolvent
+A-5191,Cosolvent
+A-5197,Cosolvent
+A-5203,Solvent
+A-5209,Solvent
+A-5229,Multi-constituent substance
+A-5233,Unstable
+A-5242,Cosolvent
+A-5248,Cosolvent
+A-5249,Cosolvent
+A-5258,Cosolvent
+A-5283,Solvent
+A-5300,Multi-constituent substance
+A-5301,Multi-constituent substance
+A-5323,Cosolvent
+A-5344,Cosolvent
+A-5349,Cosolvent
+A-5380,Cosolvent
+A-5389,Cosolvent
+A-5395,Cosolvent
+A-5407,Cosolvent
+A-5477,pH
+A-5529,Buffer
+A-5533,Cosolvent
+A-5536,Unstable
+A-5579,Multi-constituent substance
+A-5609,Cosolvent
+A-5664,LoQ
+A-5693,LoQ
+A-5724,Cosolvent
+A-5725,Estimation
+A-5734,Unstable
+A-5769,Unstable
+A-5786,Unstable
+A-5790,Cosolvent
+A-5801,Unstable
+A-5839,Estimation
+A-5883,LoQ
+A-5921,LoQ
+A-5987,Multi-constituent substance
+A-6005,LoQ
+A-6010,LoQ
+A-6012,LoQ
+A-6018,LoD
+A-6022,Cosolvent
+A-6031,LoD
+A-6038,Unstable
+A-6043,Cosolvent
+A-6054,LoQ
+A-6071,LoQ
+A-6079,LoD
+A-6108,pH
+B-24,Cosolvent
+B-98,Ionization
+B-119,Cosolvent
+B-255,Unstable
+B-498,Multi-constituent substance
+B-724,Unstable
+B-926,Multi-constituent substance
+B-1268,Cosolvent
+B-1423,Prediction
+B-1590,Cosolvent
+B-1653,Cosolvent
+B-1879,Cosolvent
+B-2370,Multi-constituent substance
+B-2689,Multi-constituent substance
+B-2815,pH
+B-2852,Cosolvent
+F-72,Estimation
+F-257,Ionization
+F-803,Estimation
+I-94,Buffer

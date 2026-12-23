@@ -1,0 +1,181 @@
+split,model,seed,variable,group,n,value
+random,CatBoost,42,MolWt,spearman,965,0.28963948740356055
+random,CatBoost,42,TPSA,spearman,965,0.13515078449042559
+random,CatBoost,42,MolLogP,spearman,965,0.13678232243734859
+random,CatBoost,42,train_similarity,spearman,965,-0.13193933729263443
+random,CatBoost,42,similarity_bin,"(-0.001, 0.25]",13,0.9927454305773443
+random,CatBoost,42,similarity_bin,"(0.25, 0.5]",319,0.8705569473742473
+random,CatBoost,42,similarity_bin,"(0.5, 0.75]",471,0.6901538328311271
+random,CatBoost,42,similarity_bin,"(0.75, 1.0]",162,0.63556221945941
+random,CatBoost,42,Group,G1,773,0.7694141571398758
+random,CatBoost,42,Group,G2,16,1.1375844129158204
+random,CatBoost,42,Group,G3,104,0.5438782089363078
+random,CatBoost,42,Group,G4,9,0.9071040736911584
+random,CatBoost,42,Group,G5,63,0.650017891387333
+random,CatBoost,42,stereo,defined,68,0.7175483640097631
+random,CatBoost,42,stereo,none_defined,897,0.7467598694237588
+random,CatBoost,42,fr_Al_OH,False,848,0.7629515097362318
+random,CatBoost,42,fr_Al_OH,True,117,0.6124274476021452
+random,CatBoost,42,fr_Ar_OH,False,883,0.7487143480194466
+random,CatBoost,42,fr_Ar_OH,True,82,0.7014892966415157
+random,CatBoost,42,fr_COO,False,850,0.7357755968289904
+random,CatBoost,42,fr_COO,True,115,0.8106750810533362
+random,CatBoost,42,fr_amide,False,794,0.7516357206015167
+random,CatBoost,42,fr_amide,True,171,0.712503681100417
+random,CatBoost,42,fr_ester,False,774,0.7602928578160835
+random,CatBoost,42,fr_ester,True,191,0.6815194747441204
+random,CatBoost,42,fr_nitrile,False,929,0.7315240765507232
+random,CatBoost,42,fr_nitrile,True,36,1.0847506808376053
+random,CatBoost,42,fr_halogen,False,720,0.7294231924079982
+random,CatBoost,42,fr_halogen,True,245,0.7896007881306812
+random,CatBoost,42,SD,spearman,192,0.1824949814176817
+random,GNN,42,MolWt,spearman,965,0.2693396462702355
+random,GNN,42,TPSA,spearman,965,0.11305704701759643
+random,GNN,42,MolLogP,spearman,965,0.12467420570928243
+random,GNN,42,train_similarity,spearman,965,-0.13206131432430418
+random,GNN,42,similarity_bin,"(-0.001, 0.25]",13,1.003424811646154
+random,GNN,42,similarity_bin,"(0.25, 0.5]",319,0.9512166474319749
+random,GNN,42,similarity_bin,"(0.5, 0.75]",471,0.6978731314670914
+random,GNN,42,similarity_bin,"(0.75, 1.0]",162,0.6931862831314815
+random,GNN,42,Group,G1,773,0.7983697672962483
+random,GNN,42,Group,G2,16,1.2358814132125
+random,GNN,42,Group,G3,104,0.6576281664211538
+random,GNN,42,Group,G4,9,0.9252609948000001
+random,GNN,42,Group,G5,63,0.6959118234619049
+random,GNN,42,stereo,defined,68,0.789717944592647
+random,GNN,42,stereo,none_defined,897,0.784588891458417
+random,GNN,42,fr_Al_OH,False,848,0.8010322088653302
+random,GNN,42,fr_Al_OH,True,117,0.6683909636982905
+random,GNN,42,fr_Ar_OH,False,883,0.7790560141306909
+random,GNN,42,fr_Ar_OH,True,82,0.8484218950378047
+random,GNN,42,fr_COO,False,850,0.767482024127294
+random,GNN,42,fr_COO,True,115,0.9140637857591304
+random,GNN,42,fr_amide,False,794,0.7925476969089421
+random,GNN,42,fr_amide,True,171,0.7496735937122807
+random,GNN,42,fr_ester,False,774,0.8072614248838501
+random,GNN,42,fr_ester,True,191,0.6945377644523559
+random,GNN,42,fr_nitrile,False,929,0.7751630381143165
+random,GNN,42,fr_nitrile,True,36,1.037516485063889
+random,GNN,42,fr_halogen,False,720,0.7633647868975001
+random,GNN,42,fr_halogen,True,245,0.8483853440991838
+random,GNN,42,SD,spearman,192,0.1387587147003771
+random,Hybrid,42,MolWt,spearman,965,0.2619520345325458
+random,Hybrid,42,TPSA,spearman,965,0.13660875293019895
+random,Hybrid,42,MolLogP,spearman,965,0.12634496029933154
+random,Hybrid,42,train_similarity,spearman,965,-0.13287520234544065
+random,Hybrid,42,similarity_bin,"(-0.001, 0.25]",13,1.2238370483999998
+random,Hybrid,42,similarity_bin,"(0.25, 0.5]",319,0.9191315331567398
+random,Hybrid,42,similarity_bin,"(0.5, 0.75]",471,0.6902241524316347
+random,Hybrid,42,similarity_bin,"(0.75, 1.0]",162,0.67521810469321
+random,Hybrid,42,Group,G1,773,0.7884553428366108
+random,Hybrid,42,Group,G2,16,1.3782436631250001
+random,Hybrid,42,Group,G3,104,0.5899775584288461
+random,Hybrid,42,Group,G4,9,0.8612755614666668
+random,Hybrid,42,Group,G5,63,0.6818527731634919
+random,Hybrid,42,stereo,defined,68,0.817745296417647
+random,Hybrid,42,stereo,none_defined,897,0.7669866993371238
+random,Hybrid,42,fr_Al_OH,False,848,0.7869025582652123
+random,Hybrid,42,fr_Al_OH,True,117,0.6521400004521367
+random,Hybrid,42,fr_Ar_OH,False,883,0.7702492354780295
+random,Hybrid,42,fr_Ar_OH,True,82,0.7739472504231709
+random,Hybrid,42,fr_COO,False,850,0.7588341506156472
+random,Hybrid,42,fr_COO,True,115,0.8572584472913043
+random,Hybrid,42,fr_amide,False,794,0.7578821637872797
+random,Hybrid,42,fr_amide,True,171,0.8294462655830407
+random,Hybrid,42,fr_ester,False,774,0.7906366386149871
+random,Hybrid,42,fr_ester,True,191,0.6892198490774869
+random,Hybrid,42,fr_nitrile,False,929,0.7595874385699677
+random,Hybrid,42,fr_nitrile,True,36,1.053806084175
+random,Hybrid,42,fr_halogen,False,720,0.7459520200931945
+random,Hybrid,42,fr_halogen,True,245,0.8428909999783673
+random,Hybrid,42,SD,spearman,192,0.26025587987955406
+scaffold,CatBoost,42,MolWt,spearman,965,0.2940956418155132
+scaffold,CatBoost,42,TPSA,spearman,965,0.1599760839098444
+scaffold,CatBoost,42,MolLogP,spearman,965,0.17303939387073997
+scaffold,CatBoost,42,train_similarity,spearman,965,-0.07674899570327037
+scaffold,CatBoost,42,similarity_bin,"(-0.001, 0.25]",73,0.8880747564101565
+scaffold,CatBoost,42,similarity_bin,"(0.25, 0.5]",625,0.9072419571858387
+scaffold,CatBoost,42,similarity_bin,"(0.5, 0.75]",234,0.8195942122151245
+scaffold,CatBoost,42,similarity_bin,"(0.75, 1.0]",33,0.5596721881704131
+scaffold,CatBoost,42,Group,G1,798,0.8975111363155921
+scaffold,CatBoost,42,Group,G2,22,0.6874799496756888
+scaffold,CatBoost,42,Group,G3,103,0.6962431286415215
+scaffold,CatBoost,42,Group,G4,11,0.8762927390962182
+scaffold,CatBoost,42,Group,G5,31,0.9490064604584078
+scaffold,CatBoost,42,stereo,defined,118,0.8487353833439713
+scaffold,CatBoost,42,stereo,none_defined,847,0.8759848088458851
+scaffold,CatBoost,42,fr_Al_OH,False,827,0.879350781345504
+scaffold,CatBoost,42,fr_Al_OH,True,138,0.8325131315530555
+scaffold,CatBoost,42,fr_Ar_OH,False,875,0.8693128414469378
+scaffold,CatBoost,42,fr_Ar_OH,True,90,0.9051241340109213
+scaffold,CatBoost,42,fr_COO,False,874,0.8705679885137925
+scaffold,CatBoost,42,fr_COO,True,91,0.892675674351636
+scaffold,CatBoost,42,fr_amide,False,775,0.8702798235474424
+scaffold,CatBoost,42,fr_amide,True,190,0.8823318161988721
+scaffold,CatBoost,42,fr_ester,False,816,0.8742731884865217
+scaffold,CatBoost,42,fr_ester,True,149,0.863778433033904
+scaffold,CatBoost,42,fr_nitrile,False,947,0.8648957868308402
+scaffold,CatBoost,42,fr_nitrile,True,18,1.28075545545821
+scaffold,CatBoost,42,fr_halogen,False,741,0.8308572454523849
+scaffold,CatBoost,42,fr_halogen,True,224,1.0109137921733757
+scaffold,CatBoost,42,SD,spearman,167,0.031095846114636415
+scaffold,GNN,42,MolWt,spearman,965,0.30384747210816226
+scaffold,GNN,42,TPSA,spearman,965,0.10752216313397751
+scaffold,GNN,42,MolLogP,spearman,965,0.22043387435023504
+scaffold,GNN,42,train_similarity,spearman,965,-0.02041860613413033
+scaffold,GNN,42,similarity_bin,"(-0.001, 0.25]",73,0.9068931332178083
+scaffold,GNN,42,similarity_bin,"(0.25, 0.5]",625,1.0151809630150401
+scaffold,GNN,42,similarity_bin,"(0.5, 0.75]",234,0.8666405180871795
+scaffold,GNN,42,similarity_bin,"(0.75, 1.0]",33,0.9094608124151514
+scaffold,GNN,42,Group,G1,798,0.9666664977903509
+scaffold,GNN,42,Group,G2,22,0.9481218775863638
+scaffold,GNN,42,Group,G3,103,0.9204785245796118
+scaffold,GNN,42,Group,G4,11,0.9048553360727272
+scaffold,GNN,42,Group,G5,31,1.176649850945161
+scaffold,GNN,42,stereo,defined,118,0.8342001601881358
+scaffold,GNN,42,stereo,none_defined,847,0.985905277153719
+scaffold,GNN,42,fr_Al_OH,False,827,0.9789090881604594
+scaffold,GNN,42,fr_Al_OH,True,138,0.8981128459615941
+scaffold,GNN,42,fr_Ar_OH,False,875,0.9581792179217143
+scaffold,GNN,42,fr_Ar_OH,True,90,1.056561921887778
+scaffold,GNN,42,fr_COO,False,874,0.9529313842814646
+scaffold,GNN,42,fr_COO,True,91,1.1058830636197803
+scaffold,GNN,42,fr_amide,False,775,0.9880285536619356
+scaffold,GNN,42,fr_amide,True,190,0.8830276819126316
+scaffold,GNN,42,fr_ester,False,816,0.9781284637346814
+scaffold,GNN,42,fr_ester,True,149,0.9083527667375838
+scaffold,GNN,42,fr_nitrile,False,947,0.9645574141684264
+scaffold,GNN,42,fr_nitrile,True,18,1.1145287463277775
+scaffold,GNN,42,fr_halogen,False,741,0.8970744290426451
+scaffold,GNN,42,fr_halogen,True,224,1.1998448068339285
+scaffold,GNN,42,SD,spearman,167,0.00031821162490430435
+scaffold,Hybrid,42,MolWt,spearman,965,0.2960259059192701
+scaffold,Hybrid,42,TPSA,spearman,965,0.13530041134673038
+scaffold,Hybrid,42,MolLogP,spearman,965,0.2005016531230998
+scaffold,Hybrid,42,train_similarity,spearman,965,-0.052092209157813534
+scaffold,Hybrid,42,similarity_bin,"(-0.001, 0.25]",73,0.9180387133712329
+scaffold,Hybrid,42,similarity_bin,"(0.25, 0.5]",625,0.91085631621968
+scaffold,Hybrid,42,similarity_bin,"(0.5, 0.75]",234,0.8471345151602564
+scaffold,Hybrid,42,similarity_bin,"(0.75, 1.0]",33,0.7951180245363636
+scaffold,Hybrid,42,Group,G1,798,0.9066175246482457
+scaffold,Hybrid,42,Group,G2,22,0.8253613959863636
+scaffold,Hybrid,42,Group,G3,103,0.8111146738368932
+scaffold,Hybrid,42,Group,G4,11,0.6220760114181818
+scaffold,Hybrid,42,Group,G5,31,0.9272261986709679
+scaffold,Hybrid,42,stereo,defined,118,0.9085656908338984
+scaffold,Hybrid,42,stereo,none_defined,847,0.8896808070273908
+scaffold,Hybrid,42,fr_Al_OH,False,827,0.89005952637896
+scaffold,Hybrid,42,fr_Al_OH,True,138,0.9035591793855071
+scaffold,Hybrid,42,fr_Ar_OH,False,875,0.8934403153432
+scaffold,Hybrid,42,fr_Ar_OH,True,90,0.8778902127255557
+scaffold,Hybrid,42,fr_COO,False,874,0.8744603177718536
+scaffold,Hybrid,42,fr_COO,True,91,1.0603524982197803
+scaffold,Hybrid,42,fr_amide,False,775,0.902286305539484
+scaffold,Hybrid,42,fr_amide,True,190,0.8499921488289474
+scaffold,Hybrid,42,fr_ester,False,816,0.8964671493444851
+scaffold,Hybrid,42,fr_ester,True,149,0.8674711490302014
+scaffold,Hybrid,42,fr_nitrile,False,947,0.8844196884049631
+scaffold,Hybrid,42,fr_nitrile,True,18,1.2902750083944445
+scaffold,Hybrid,42,fr_halogen,False,741,0.8654226485406207
+scaffold,Hybrid,42,fr_halogen,True,224,0.9798759486696428
+scaffold,Hybrid,42,SD,spearman,167,0.05891552962954956

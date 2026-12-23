@@ -1,0 +1,17 @@
+contrast,model,left_total,right_total,cells,left_n,right_n,overlap_weight,right_minus_left_mae
+AqSolDB: unspecified minus None detected,CatBoost,527,351,15,462,328,297,-0.028425943
+AqSolDB: unspecified minus None detected,LightGBM,527,351,15,462,328,297,-0.01083709
+AqSolDB: unspecified minus None detected,GNN,527,351,15,462,328,297,-0.075768415
+AqSolDB: unspecified minus None detected,Hybrid,527,351,15,462,328,297,-0.00098327434
+AqSolDB: unspecified minus Fully specified,CatBoost,87,351,8,69,251,69,0.22844888
+AqSolDB: unspecified minus Fully specified,LightGBM,87,351,8,69,251,69,0.17352228
+AqSolDB: unspecified minus Fully specified,GNN,87,351,8,69,251,69,0.26487821
+AqSolDB: unspecified minus Fully specified,Hybrid,87,351,8,69,251,69,0.16912555
+OChemUnseen: unspecified minus None detected,CatBoost,880,666,15,827,649,550,0.15834247
+OChemUnseen: unspecified minus None detected,LightGBM,880,666,15,827,649,550,0.14879288
+OChemUnseen: unspecified minus None detected,GNN,880,666,15,827,649,550,0.099415799
+OChemUnseen: unspecified minus None detected,Hybrid,880,666,15,827,649,550,0.21121622
+OChemUnseen minus AqSolDB,CatBoost,965,1546,19,935,1525,811,0.24955229
+OChemUnseen minus AqSolDB,LightGBM,965,1546,19,935,1525,811,0.24501917
+OChemUnseen minus AqSolDB,GNN,965,1546,19,935,1525,811,0.21876231
+OChemUnseen minus AqSolDB,Hybrid,965,1546,19,935,1525,811,0.18925714

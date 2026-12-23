@@ -1,0 +1,21 @@
+{
+  "measurements": 295,
+  "compounds": 251,
+  "source_publications": 261,
+  "min_temperature_K": 297.79,
+  "max_temperature_K": 298.45,
+  "max_log10_error": 6.933520424468043e-11,
+  "max_density_conversion_difference": 0.0004629023391889975,
+  "maximum_mole_fraction": 0.0095,
+  "original_receipts": 4,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261212,
+  "original_pairs": 16,
+  "original_pair_compounds": 22,
+  "original_compounds_reused": 10,
+  "original_same_temperature": 16,
+  "small_gap_pairs": 24,
+  "additional_candidates": 42,
+  "additional_pairs": 0,
+  "additional_publications": 0
+}

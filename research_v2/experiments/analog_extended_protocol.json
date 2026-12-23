@@ -1,0 +1,20 @@
+{
+  "evaluation_seed": 42,
+  "model_training_split": "scaffold",
+  "primary_assay": "AstraZeneca (CHEMBL3301364)",
+  "separate_replication_assays": ["Biogen kinetic pH 6.8", "BigSolDB new water series"],
+  "primary_tanimoto": 0.7,
+  "similarity_bands": [[0.6, 0.7], [0.7, 0.8], [0.8, 1.0]],
+  "absolute_logS_groups": [0.0, 0.3, 0.5, 1.0],
+  "pair_selection": "Highest similarity first; at most one pair per chemical identity in each panel. Tie breaks by recorded temperature distance to 298.15 K, then stable source and structure order. Experimental differences and model outputs are excluded from matching.",
+  "pair_uncertainty": "Paired comparison on the same molecules. Within each panel, bootstrap connected clusters of nonempty Murcko scaffolds, and shared DOI where there are multiple studies. Show 95% intervals only with at least 8 clusters. A single assay does not estimate cross-laboratory variability.",
+  "catalog": "Same protocol. Deterministic SHA-256 split with approx. 20% queries for each large assay. Always take up to 5 nearest candidates without using any logS. BigSolDB groups are small, so leave one out within each DOI and exact temperature.",
+  "ranking": ["Tanimoto", "Predicted candidate logS after the same Tanimoto shortlist", "Measured candidate logS after the same Tanimoto shortlist"],
+  "exact_ties": "Absolute measured gap <=1e-8 is a tie. A predicted tie cannot identify the more soluble compound.",
+  "chemistry": "Chiral Morgan radius 2, 2048 bits. Single organic component and neutral net charge. Exclude matches with AqSolDB, ESOL, OChemUnseen, OChemCurated and the original BigSolDB panel by full/parent/connectivity/InChI and neutral-parent canonical tautomer; CAS where available. Remove shared identities across new panels. Allow a median of repeats only with at most 0.3 logS spread; exclude ambiguous structural variants and conflicting repeats.",
+  "az_limits": "Use only values strictly within documented 100–1500000 nM range; allow literal equality or absent relation for interior values with no validity flag.",
+  "biogen_limits": "Use source measured numeric log10(ug/mL); omit exact -1 floor as a precaution. Temperature and sample-level uncertainty not imputed.",
+  "bigsol_window": "20–30 C, water, within DOI/method/exact temperature, outside old panel molecules and publications. Apply the existing dilute and phase eligibility rules.",
+  "bootstrap_resamples": 4000,
+  "bootstrap_random_seed": 420773
+}

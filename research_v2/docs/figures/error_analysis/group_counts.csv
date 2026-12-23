@@ -1,0 +1,569 @@
+dataset,split,seed,feature,group,n
+AqSolDB,random,42,actual,"(-inf, -6.0]",122
+AqSolDB,random,42,actual,"(-6.0, -4.0]",176
+AqSolDB,random,42,actual,"(-4.0, -2.0]",334
+AqSolDB,random,42,actual,"(-2.0, 0.0]",247
+AqSolDB,random,42,actual,"(0.0, inf]",86
+AqSolDB,random,42,MolWt,"(-inf, 150.0]",159
+AqSolDB,random,42,MolWt,"(150.0, 250.0]",368
+AqSolDB,random,42,MolWt,"(250.0, 400.0]",323
+AqSolDB,random,42,MolWt,"(400.0, 600.0]",72
+AqSolDB,random,42,MolWt,"(600.0, inf]",43
+AqSolDB,random,42,MolLogP,"(-inf, 0.0]",113
+AqSolDB,random,42,MolLogP,"(0.0, 2.0]",333
+AqSolDB,random,42,MolLogP,"(2.0, 4.0]",323
+AqSolDB,random,42,MolLogP,"(4.0, 6.0]",121
+AqSolDB,random,42,MolLogP,"(6.0, inf]",75
+AqSolDB,random,42,TPSA,"(-inf, 40.0]",376
+AqSolDB,random,42,TPSA,"(40.0, 80.0]",354
+AqSolDB,random,42,TPSA,"(80.0, 120.0]",158
+AqSolDB,random,42,TPSA,"(120.0, inf]",77
+AqSolDB,random,42,NumHDonors,"(-inf, 0.0]",415
+AqSolDB,random,42,NumHDonors,"(0.0, 1.0]",289
+AqSolDB,random,42,NumHDonors,"(1.0, 2.0]",180
+AqSolDB,random,42,NumHDonors,"(2.0, inf]",81
+AqSolDB,random,42,NumHAcceptors,"(-inf, 1.0]",214
+AqSolDB,random,42,NumHAcceptors,"(1.0, 3.0]",367
+AqSolDB,random,42,NumHAcceptors,"(3.0, 5.0]",239
+AqSolDB,random,42,NumHAcceptors,"(5.0, inf]",145
+AqSolDB,random,42,NumRotatableBonds,"(-inf, 1.0]",280
+AqSolDB,random,42,NumRotatableBonds,"(1.0, 4.0]",378
+AqSolDB,random,42,NumRotatableBonds,"(4.0, 8.0]",196
+AqSolDB,random,42,NumRotatableBonds,"(8.0, inf]",111
+AqSolDB,random,42,similarity,"(-inf, 0.25]",13
+AqSolDB,random,42,similarity,"(0.25, 0.4]",123
+AqSolDB,random,42,similarity,"(0.4, 0.55]",277
+AqSolDB,random,42,similarity,"(0.55, 0.7]",310
+AqSolDB,random,42,similarity,"(0.7, inf]",242
+AqSolDB,random,42,SD,"(-inf, 0.0]",773
+AqSolDB,random,42,SD,"(0.0, 0.1]",86
+AqSolDB,random,42,SD,"(0.1, 0.5]",81
+AqSolDB,random,42,SD,"(0.5, inf]",25
+AqSolDB,random,42,fr_Al_OH,False,848
+AqSolDB,random,42,fr_Al_OH,True,117
+AqSolDB,random,42,fr_Ar_OH,False,883
+AqSolDB,random,42,fr_Ar_OH,True,82
+AqSolDB,random,42,fr_COO,False,850
+AqSolDB,random,42,fr_COO,True,115
+AqSolDB,random,42,fr_amide,False,794
+AqSolDB,random,42,fr_amide,True,171
+AqSolDB,random,42,fr_ester,False,774
+AqSolDB,random,42,fr_ester,True,191
+AqSolDB,random,42,fr_halogen,False,720
+AqSolDB,random,42,fr_halogen,True,245
+AqSolDB,random,42,charge,False,953
+AqSolDB,random,42,charge,True,12
+AqSolDB,random,42,components,False,914
+AqSolDB,random,42,components,True,51
+AqSolDB,random,42,stereo,Fully specified,52
+AqSolDB,random,42,stereo,None detected,665
+AqSolDB,random,42,stereo,Unspecified present,248
+AqSolDB,random,42,source,A,332
+AqSolDB,random,42,source,B,359
+AqSolDB,random,42,source,C,136
+AqSolDB,random,42,source,D,16
+AqSolDB,random,42,source,E,14
+AqSolDB,random,42,source,F,85
+AqSolDB,random,42,source,G,11
+AqSolDB,random,42,source,H,8
+AqSolDB,random,42,source,I,4
+AqSolDB,random,42,Group,G1,773
+AqSolDB,random,42,Group,G2,16
+AqSolDB,random,42,Group,G3,104
+AqSolDB,random,42,Group,G4,9
+AqSolDB,random,42,Group,G5,63
+AqSolDB,random,42,repeat_sd,repeat SD <=0.5,167
+AqSolDB,random,42,repeat_sd,repeat SD >0.5,25
+AqSolDB,random,42,repeat_sd,single,773
+OChemUnseen,random,42,actual,"(-inf, -6.0]",83
+OChemUnseen,random,42,actual,"(-6.0, -4.0]",229
+OChemUnseen,random,42,actual,"(-4.0, -2.0]",588
+OChemUnseen,random,42,actual,"(-2.0, 0.0]",470
+OChemUnseen,random,42,actual,"(0.0, inf]",176
+OChemUnseen,random,42,MolWt,"(-inf, 150.0]",153
+OChemUnseen,random,42,MolWt,"(150.0, 250.0]",588
+OChemUnseen,random,42,MolWt,"(250.0, 400.0]",613
+OChemUnseen,random,42,MolWt,"(400.0, 600.0]",156
+OChemUnseen,random,42,MolWt,"(600.0, inf]",36
+OChemUnseen,random,42,MolLogP,"(-inf, 0.0]",455
+OChemUnseen,random,42,MolLogP,"(0.0, 2.0]",589
+OChemUnseen,random,42,MolLogP,"(2.0, 4.0]",339
+OChemUnseen,random,42,MolLogP,"(4.0, 6.0]",119
+OChemUnseen,random,42,MolLogP,"(6.0, inf]",44
+OChemUnseen,random,42,TPSA,"(-inf, 40.0]",284
+OChemUnseen,random,42,TPSA,"(40.0, 80.0]",637
+OChemUnseen,random,42,TPSA,"(80.0, 120.0]",421
+OChemUnseen,random,42,TPSA,"(120.0, inf]",204
+OChemUnseen,random,42,NumHDonors,"(-inf, 0.0]",631
+OChemUnseen,random,42,NumHDonors,"(0.0, 1.0]",412
+OChemUnseen,random,42,NumHDonors,"(1.0, 2.0]",312
+OChemUnseen,random,42,NumHDonors,"(2.0, inf]",191
+OChemUnseen,random,42,NumHAcceptors,"(-inf, 1.0]",113
+OChemUnseen,random,42,NumHAcceptors,"(1.0, 3.0]",515
+OChemUnseen,random,42,NumHAcceptors,"(3.0, 5.0]",569
+OChemUnseen,random,42,NumHAcceptors,"(5.0, inf]",349
+OChemUnseen,random,42,NumRotatableBonds,"(-inf, 1.0]",336
+OChemUnseen,random,42,NumRotatableBonds,"(1.0, 4.0]",641
+OChemUnseen,random,42,NumRotatableBonds,"(4.0, 8.0]",435
+OChemUnseen,random,42,NumRotatableBonds,"(8.0, inf]",134
+OChemUnseen,random,42,similarity,"(-inf, 0.25]",98
+OChemUnseen,random,42,similarity,"(0.25, 0.4]",450
+OChemUnseen,random,42,similarity,"(0.4, 0.55]",515
+OChemUnseen,random,42,similarity,"(0.55, 0.7]",349
+OChemUnseen,random,42,similarity,"(0.7, inf]",134
+OChemUnseen,random,42,fr_Al_OH,False,1298
+OChemUnseen,random,42,fr_Al_OH,True,248
+OChemUnseen,random,42,fr_Ar_OH,False,1432
+OChemUnseen,random,42,fr_Ar_OH,True,114
+OChemUnseen,random,42,fr_COO,False,1286
+OChemUnseen,random,42,fr_COO,True,260
+OChemUnseen,random,42,fr_amide,False,1203
+OChemUnseen,random,42,fr_amide,True,343
+OChemUnseen,random,42,fr_ester,False,1319
+OChemUnseen,random,42,fr_ester,True,227
+OChemUnseen,random,42,fr_halogen,False,1209
+OChemUnseen,random,42,fr_halogen,True,337
+OChemUnseen,random,42,charge,False,999
+OChemUnseen,random,42,charge,True,547
+OChemUnseen,random,42,components,False,1540
+OChemUnseen,random,42,components,True,6
+OChemUnseen,random,42,stereo,None detected,880
+OChemUnseen,random,42,stereo,Unspecified present,666
+OChemUnseen,random,42,novel_scaffold,False,1151
+OChemUnseen,random,42,novel_scaffold,True,395
+AqSolDB,random,137,actual,"(-inf, -6.0]",129
+AqSolDB,random,137,actual,"(-6.0, -4.0]",175
+AqSolDB,random,137,actual,"(-4.0, -2.0]",308
+AqSolDB,random,137,actual,"(-2.0, 0.0]",265
+AqSolDB,random,137,actual,"(0.0, inf]",88
+AqSolDB,random,137,MolWt,"(-inf, 150.0]",183
+AqSolDB,random,137,MolWt,"(150.0, 250.0]",363
+AqSolDB,random,137,MolWt,"(250.0, 400.0]",296
+AqSolDB,random,137,MolWt,"(400.0, 600.0]",92
+AqSolDB,random,137,MolWt,"(600.0, inf]",31
+AqSolDB,random,137,MolLogP,"(-inf, 0.0]",103
+AqSolDB,random,137,MolLogP,"(0.0, 2.0]",350
+AqSolDB,random,137,MolLogP,"(2.0, 4.0]",314
+AqSolDB,random,137,MolLogP,"(4.0, 6.0]",122
+AqSolDB,random,137,MolLogP,"(6.0, inf]",76
+AqSolDB,random,137,TPSA,"(-inf, 40.0]",420
+AqSolDB,random,137,TPSA,"(40.0, 80.0]",326
+AqSolDB,random,137,TPSA,"(80.0, 120.0]",141
+AqSolDB,random,137,TPSA,"(120.0, inf]",78
+AqSolDB,random,137,NumHDonors,"(-inf, 0.0]",437
+AqSolDB,random,137,NumHDonors,"(0.0, 1.0]",263
+AqSolDB,random,137,NumHDonors,"(1.0, 2.0]",178
+AqSolDB,random,137,NumHDonors,"(2.0, inf]",87
+AqSolDB,random,137,NumHAcceptors,"(-inf, 1.0]",250
+AqSolDB,random,137,NumHAcceptors,"(1.0, 3.0]",364
+AqSolDB,random,137,NumHAcceptors,"(3.0, 5.0]",220
+AqSolDB,random,137,NumHAcceptors,"(5.0, inf]",131
+AqSolDB,random,137,NumRotatableBonds,"(-inf, 1.0]",276
+AqSolDB,random,137,NumRotatableBonds,"(1.0, 4.0]",383
+AqSolDB,random,137,NumRotatableBonds,"(4.0, 8.0]",204
+AqSolDB,random,137,NumRotatableBonds,"(8.0, inf]",102
+AqSolDB,random,137,similarity,"(-inf, 0.25]",16
+AqSolDB,random,137,similarity,"(0.25, 0.4]",114
+AqSolDB,random,137,similarity,"(0.4, 0.55]",270
+AqSolDB,random,137,similarity,"(0.55, 0.7]",335
+AqSolDB,random,137,similarity,"(0.7, inf]",230
+AqSolDB,random,137,SD,"(-inf, 0.0]",766
+AqSolDB,random,137,SD,"(0.0, 0.1]",100
+AqSolDB,random,137,SD,"(0.1, 0.5]",74
+AqSolDB,random,137,SD,"(0.5, inf]",25
+AqSolDB,random,137,fr_Al_OH,False,850
+AqSolDB,random,137,fr_Al_OH,True,115
+AqSolDB,random,137,fr_Ar_OH,False,906
+AqSolDB,random,137,fr_Ar_OH,True,59
+AqSolDB,random,137,fr_COO,False,862
+AqSolDB,random,137,fr_COO,True,103
+AqSolDB,random,137,fr_amide,False,778
+AqSolDB,random,137,fr_amide,True,187
+AqSolDB,random,137,fr_ester,False,808
+AqSolDB,random,137,fr_ester,True,157
+AqSolDB,random,137,fr_halogen,False,707
+AqSolDB,random,137,fr_halogen,True,258
+AqSolDB,random,137,charge,False,955
+AqSolDB,random,137,charge,True,10
+AqSolDB,random,137,components,False,916
+AqSolDB,random,137,components,True,49
+AqSolDB,random,137,stereo,Fully specified,50
+AqSolDB,random,137,stereo,None detected,669
+AqSolDB,random,137,stereo,Unspecified present,246
+AqSolDB,random,137,source,A,330
+AqSolDB,random,137,source,B,355
+AqSolDB,random,137,source,C,149
+AqSolDB,random,137,source,D,13
+AqSolDB,random,137,source,E,20
+AqSolDB,random,137,source,F,77
+AqSolDB,random,137,source,G,10
+AqSolDB,random,137,source,H,9
+AqSolDB,random,137,source,I,2
+AqSolDB,random,137,Group,G1,766
+AqSolDB,random,137,Group,G2,15
+AqSolDB,random,137,Group,G3,125
+AqSolDB,random,137,Group,G4,10
+AqSolDB,random,137,Group,G5,49
+AqSolDB,random,137,repeat_sd,repeat SD <=0.5,174
+AqSolDB,random,137,repeat_sd,repeat SD >0.5,25
+AqSolDB,random,137,repeat_sd,single,766
+AqSolDB,random,2026,actual,"(-inf, -6.0]",124
+AqSolDB,random,2026,actual,"(-6.0, -4.0]",184
+AqSolDB,random,2026,actual,"(-4.0, -2.0]",291
+AqSolDB,random,2026,actual,"(-2.0, 0.0]",292
+AqSolDB,random,2026,actual,"(0.0, inf]",74
+AqSolDB,random,2026,MolWt,"(-inf, 150.0]",190
+AqSolDB,random,2026,MolWt,"(150.0, 250.0]",360
+AqSolDB,random,2026,MolWt,"(250.0, 400.0]",301
+AqSolDB,random,2026,MolWt,"(400.0, 600.0]",69
+AqSolDB,random,2026,MolWt,"(600.0, inf]",45
+AqSolDB,random,2026,MolLogP,"(-inf, 0.0]",120
+AqSolDB,random,2026,MolLogP,"(0.0, 2.0]",333
+AqSolDB,random,2026,MolLogP,"(2.0, 4.0]",316
+AqSolDB,random,2026,MolLogP,"(4.0, 6.0]",125
+AqSolDB,random,2026,MolLogP,"(6.0, inf]",71
+AqSolDB,random,2026,TPSA,"(-inf, 40.0]",402
+AqSolDB,random,2026,TPSA,"(40.0, 80.0]",345
+AqSolDB,random,2026,TPSA,"(80.0, 120.0]",134
+AqSolDB,random,2026,TPSA,"(120.0, inf]",84
+AqSolDB,random,2026,NumHDonors,"(-inf, 0.0]",426
+AqSolDB,random,2026,NumHDonors,"(0.0, 1.0]",287
+AqSolDB,random,2026,NumHDonors,"(1.0, 2.0]",169
+AqSolDB,random,2026,NumHDonors,"(2.0, inf]",83
+AqSolDB,random,2026,NumHAcceptors,"(-inf, 1.0]",259
+AqSolDB,random,2026,NumHAcceptors,"(1.0, 3.0]",357
+AqSolDB,random,2026,NumHAcceptors,"(3.0, 5.0]",209
+AqSolDB,random,2026,NumHAcceptors,"(5.0, inf]",140
+AqSolDB,random,2026,NumRotatableBonds,"(-inf, 1.0]",291
+AqSolDB,random,2026,NumRotatableBonds,"(1.0, 4.0]",383
+AqSolDB,random,2026,NumRotatableBonds,"(4.0, 8.0]",182
+AqSolDB,random,2026,NumRotatableBonds,"(8.0, inf]",109
+AqSolDB,random,2026,similarity,"(-inf, 0.25]",9
+AqSolDB,random,2026,similarity,"(0.25, 0.4]",135
+AqSolDB,random,2026,similarity,"(0.4, 0.55]",250
+AqSolDB,random,2026,similarity,"(0.55, 0.7]",324
+AqSolDB,random,2026,similarity,"(0.7, inf]",247
+AqSolDB,random,2026,SD,"(-inf, 0.0]",739
+AqSolDB,random,2026,SD,"(0.0, 0.1]",101
+AqSolDB,random,2026,SD,"(0.1, 0.5]",93
+AqSolDB,random,2026,SD,"(0.5, inf]",32
+AqSolDB,random,2026,fr_Al_OH,False,851
+AqSolDB,random,2026,fr_Al_OH,True,114
+AqSolDB,random,2026,fr_Ar_OH,False,883
+AqSolDB,random,2026,fr_Ar_OH,True,82
+AqSolDB,random,2026,fr_COO,False,861
+AqSolDB,random,2026,fr_COO,True,104
+AqSolDB,random,2026,fr_amide,False,785
+AqSolDB,random,2026,fr_amide,True,180
+AqSolDB,random,2026,fr_ester,False,814
+AqSolDB,random,2026,fr_ester,True,151
+AqSolDB,random,2026,fr_halogen,False,718
+AqSolDB,random,2026,fr_halogen,True,247
+AqSolDB,random,2026,charge,False,955
+AqSolDB,random,2026,charge,True,10
+AqSolDB,random,2026,components,False,910
+AqSolDB,random,2026,components,True,55
+AqSolDB,random,2026,stereo,Fully specified,58
+AqSolDB,random,2026,stereo,None detected,678
+AqSolDB,random,2026,stereo,Unspecified present,229
+AqSolDB,random,2026,source,A,363
+AqSolDB,random,2026,source,B,353
+AqSolDB,random,2026,source,C,121
+AqSolDB,random,2026,source,D,15
+AqSolDB,random,2026,source,E,23
+AqSolDB,random,2026,source,F,64
+AqSolDB,random,2026,source,G,13
+AqSolDB,random,2026,source,H,6
+AqSolDB,random,2026,source,I,7
+AqSolDB,random,2026,Group,G1,739
+AqSolDB,random,2026,Group,G2,21
+AqSolDB,random,2026,Group,G3,123
+AqSolDB,random,2026,Group,G4,11
+AqSolDB,random,2026,Group,G5,71
+AqSolDB,random,2026,repeat_sd,repeat SD <=0.5,194
+AqSolDB,random,2026,repeat_sd,repeat SD >0.5,32
+AqSolDB,random,2026,repeat_sd,single,739
+AqSolDB,scaffold,42,actual,"(-inf, -6.0]",136
+AqSolDB,scaffold,42,actual,"(-6.0, -4.0]",218
+AqSolDB,scaffold,42,actual,"(-4.0, -2.0]",324
+AqSolDB,scaffold,42,actual,"(-2.0, 0.0]",208
+AqSolDB,scaffold,42,actual,"(0.0, inf]",79
+AqSolDB,scaffold,42,MolWt,"(-inf, 150.0]",105
+AqSolDB,scaffold,42,MolWt,"(150.0, 250.0]",267
+AqSolDB,scaffold,42,MolWt,"(250.0, 400.0]",402
+AqSolDB,scaffold,42,MolWt,"(400.0, 600.0]",102
+AqSolDB,scaffold,42,MolWt,"(600.0, inf]",89
+AqSolDB,scaffold,42,MolLogP,"(-inf, 0.0]",133
+AqSolDB,scaffold,42,MolLogP,"(0.0, 2.0]",290
+AqSolDB,scaffold,42,MolLogP,"(2.0, 4.0]",314
+AqSolDB,scaffold,42,MolLogP,"(4.0, 6.0]",146
+AqSolDB,scaffold,42,MolLogP,"(6.0, inf]",82
+AqSolDB,scaffold,42,TPSA,"(-inf, 40.0]",309
+AqSolDB,scaffold,42,TPSA,"(40.0, 80.0]",357
+AqSolDB,scaffold,42,TPSA,"(80.0, 120.0]",167
+AqSolDB,scaffold,42,TPSA,"(120.0, inf]",132
+AqSolDB,scaffold,42,NumHDonors,"(-inf, 0.0]",402
+AqSolDB,scaffold,42,NumHDonors,"(0.0, 1.0]",248
+AqSolDB,scaffold,42,NumHDonors,"(1.0, 2.0]",189
+AqSolDB,scaffold,42,NumHDonors,"(2.0, inf]",126
+AqSolDB,scaffold,42,NumHAcceptors,"(-inf, 1.0]",137
+AqSolDB,scaffold,42,NumHAcceptors,"(1.0, 3.0]",338
+AqSolDB,scaffold,42,NumHAcceptors,"(3.0, 5.0]",262
+AqSolDB,scaffold,42,NumHAcceptors,"(5.0, inf]",228
+AqSolDB,scaffold,42,NumRotatableBonds,"(-inf, 1.0]",336
+AqSolDB,scaffold,42,NumRotatableBonds,"(1.0, 4.0]",347
+AqSolDB,scaffold,42,NumRotatableBonds,"(4.0, 8.0]",187
+AqSolDB,scaffold,42,NumRotatableBonds,"(8.0, inf]",95
+AqSolDB,scaffold,42,similarity,"(-inf, 0.25]",73
+AqSolDB,scaffold,42,similarity,"(0.25, 0.4]",379
+AqSolDB,scaffold,42,similarity,"(0.4, 0.55]",310
+AqSolDB,scaffold,42,similarity,"(0.55, 0.7]",155
+AqSolDB,scaffold,42,similarity,"(0.7, inf]",48
+AqSolDB,scaffold,42,SD,"(-inf, 0.0]",798
+AqSolDB,scaffold,42,SD,"(0.0, 0.1]",69
+AqSolDB,scaffold,42,SD,"(0.1, 0.5]",65
+AqSolDB,scaffold,42,SD,"(0.5, inf]",33
+AqSolDB,scaffold,42,fr_Al_OH,False,827
+AqSolDB,scaffold,42,fr_Al_OH,True,138
+AqSolDB,scaffold,42,fr_Ar_OH,False,875
+AqSolDB,scaffold,42,fr_Ar_OH,True,90
+AqSolDB,scaffold,42,fr_COO,False,874
+AqSolDB,scaffold,42,fr_COO,True,91
+AqSolDB,scaffold,42,fr_amide,False,775
+AqSolDB,scaffold,42,fr_amide,True,190
+AqSolDB,scaffold,42,fr_ester,False,816
+AqSolDB,scaffold,42,fr_ester,True,149
+AqSolDB,scaffold,42,fr_halogen,False,741
+AqSolDB,scaffold,42,fr_halogen,True,224
+AqSolDB,scaffold,42,charge,False,959
+AqSolDB,scaffold,42,charge,True,6
+AqSolDB,scaffold,42,components,False,882
+AqSolDB,scaffold,42,components,True,83
+AqSolDB,scaffold,42,stereo,Fully specified,87
+AqSolDB,scaffold,42,stereo,None detected,527
+AqSolDB,scaffold,42,stereo,Unspecified present,351
+AqSolDB,scaffold,42,source,A,339
+AqSolDB,scaffold,42,source,B,310
+AqSolDB,scaffold,42,source,C,169
+AqSolDB,scaffold,42,source,D,15
+AqSolDB,scaffold,42,source,E,20
+AqSolDB,scaffold,42,source,F,87
+AqSolDB,scaffold,42,source,G,11
+AqSolDB,scaffold,42,source,H,6
+AqSolDB,scaffold,42,source,I,8
+AqSolDB,scaffold,42,Group,G1,798
+AqSolDB,scaffold,42,Group,G2,22
+AqSolDB,scaffold,42,Group,G3,103
+AqSolDB,scaffold,42,Group,G4,11
+AqSolDB,scaffold,42,Group,G5,31
+AqSolDB,scaffold,42,repeat_sd,repeat SD <=0.5,134
+AqSolDB,scaffold,42,repeat_sd,repeat SD >0.5,33
+AqSolDB,scaffold,42,repeat_sd,single,798
+OChemUnseen,scaffold,42,actual,"(-inf, -6.0]",83
+OChemUnseen,scaffold,42,actual,"(-6.0, -4.0]",229
+OChemUnseen,scaffold,42,actual,"(-4.0, -2.0]",588
+OChemUnseen,scaffold,42,actual,"(-2.0, 0.0]",470
+OChemUnseen,scaffold,42,actual,"(0.0, inf]",176
+OChemUnseen,scaffold,42,MolWt,"(-inf, 150.0]",153
+OChemUnseen,scaffold,42,MolWt,"(150.0, 250.0]",588
+OChemUnseen,scaffold,42,MolWt,"(250.0, 400.0]",613
+OChemUnseen,scaffold,42,MolWt,"(400.0, 600.0]",156
+OChemUnseen,scaffold,42,MolWt,"(600.0, inf]",36
+OChemUnseen,scaffold,42,MolLogP,"(-inf, 0.0]",455
+OChemUnseen,scaffold,42,MolLogP,"(0.0, 2.0]",589
+OChemUnseen,scaffold,42,MolLogP,"(2.0, 4.0]",339
+OChemUnseen,scaffold,42,MolLogP,"(4.0, 6.0]",119
+OChemUnseen,scaffold,42,MolLogP,"(6.0, inf]",44
+OChemUnseen,scaffold,42,TPSA,"(-inf, 40.0]",284
+OChemUnseen,scaffold,42,TPSA,"(40.0, 80.0]",637
+OChemUnseen,scaffold,42,TPSA,"(80.0, 120.0]",421
+OChemUnseen,scaffold,42,TPSA,"(120.0, inf]",204
+OChemUnseen,scaffold,42,NumHDonors,"(-inf, 0.0]",631
+OChemUnseen,scaffold,42,NumHDonors,"(0.0, 1.0]",412
+OChemUnseen,scaffold,42,NumHDonors,"(1.0, 2.0]",312
+OChemUnseen,scaffold,42,NumHDonors,"(2.0, inf]",191
+OChemUnseen,scaffold,42,NumHAcceptors,"(-inf, 1.0]",113
+OChemUnseen,scaffold,42,NumHAcceptors,"(1.0, 3.0]",515
+OChemUnseen,scaffold,42,NumHAcceptors,"(3.0, 5.0]",569
+OChemUnseen,scaffold,42,NumHAcceptors,"(5.0, inf]",349
+OChemUnseen,scaffold,42,NumRotatableBonds,"(-inf, 1.0]",336
+OChemUnseen,scaffold,42,NumRotatableBonds,"(1.0, 4.0]",641
+OChemUnseen,scaffold,42,NumRotatableBonds,"(4.0, 8.0]",435
+OChemUnseen,scaffold,42,NumRotatableBonds,"(8.0, inf]",134
+OChemUnseen,scaffold,42,similarity,"(-inf, 0.25]",175
+OChemUnseen,scaffold,42,similarity,"(0.25, 0.4]",539
+OChemUnseen,scaffold,42,similarity,"(0.4, 0.55]",417
+OChemUnseen,scaffold,42,similarity,"(0.55, 0.7]",298
+OChemUnseen,scaffold,42,similarity,"(0.7, inf]",117
+OChemUnseen,scaffold,42,fr_Al_OH,False,1298
+OChemUnseen,scaffold,42,fr_Al_OH,True,248
+OChemUnseen,scaffold,42,fr_Ar_OH,False,1432
+OChemUnseen,scaffold,42,fr_Ar_OH,True,114
+OChemUnseen,scaffold,42,fr_COO,False,1286
+OChemUnseen,scaffold,42,fr_COO,True,260
+OChemUnseen,scaffold,42,fr_amide,False,1203
+OChemUnseen,scaffold,42,fr_amide,True,343
+OChemUnseen,scaffold,42,fr_ester,False,1319
+OChemUnseen,scaffold,42,fr_ester,True,227
+OChemUnseen,scaffold,42,fr_halogen,False,1209
+OChemUnseen,scaffold,42,fr_halogen,True,337
+OChemUnseen,scaffold,42,charge,False,999
+OChemUnseen,scaffold,42,charge,True,547
+OChemUnseen,scaffold,42,components,False,1540
+OChemUnseen,scaffold,42,components,True,6
+OChemUnseen,scaffold,42,stereo,None detected,880
+OChemUnseen,scaffold,42,stereo,Unspecified present,666
+OChemUnseen,scaffold,42,novel_scaffold,False,827
+OChemUnseen,scaffold,42,novel_scaffold,True,719
+AqSolDB,scaffold,137,actual,"(-inf, -6.0]",107
+AqSolDB,scaffold,137,actual,"(-6.0, -4.0]",195
+AqSolDB,scaffold,137,actual,"(-4.0, -2.0]",348
+AqSolDB,scaffold,137,actual,"(-2.0, 0.0]",248
+AqSolDB,scaffold,137,actual,"(0.0, inf]",67
+AqSolDB,scaffold,137,MolWt,"(-inf, 150.0]",88
+AqSolDB,scaffold,137,MolWt,"(150.0, 250.0]",286
+AqSolDB,scaffold,137,MolWt,"(250.0, 400.0]",398
+AqSolDB,scaffold,137,MolWt,"(400.0, 600.0]",114
+AqSolDB,scaffold,137,MolWt,"(600.0, inf]",79
+AqSolDB,scaffold,137,MolLogP,"(-inf, 0.0]",158
+AqSolDB,scaffold,137,MolLogP,"(0.0, 2.0]",305
+AqSolDB,scaffold,137,MolLogP,"(2.0, 4.0]",314
+AqSolDB,scaffold,137,MolLogP,"(4.0, 6.0]",125
+AqSolDB,scaffold,137,MolLogP,"(6.0, inf]",63
+AqSolDB,scaffold,137,TPSA,"(-inf, 40.0]",298
+AqSolDB,scaffold,137,TPSA,"(40.0, 80.0]",331
+AqSolDB,scaffold,137,TPSA,"(80.0, 120.0]",186
+AqSolDB,scaffold,137,TPSA,"(120.0, inf]",150
+AqSolDB,scaffold,137,NumHDonors,"(-inf, 0.0]",356
+AqSolDB,scaffold,137,NumHDonors,"(0.0, 1.0]",247
+AqSolDB,scaffold,137,NumHDonors,"(1.0, 2.0]",212
+AqSolDB,scaffold,137,NumHDonors,"(2.0, inf]",150
+AqSolDB,scaffold,137,NumHAcceptors,"(-inf, 1.0]",123
+AqSolDB,scaffold,137,NumHAcceptors,"(1.0, 3.0]",339
+AqSolDB,scaffold,137,NumHAcceptors,"(3.0, 5.0]",269
+AqSolDB,scaffold,137,NumHAcceptors,"(5.0, inf]",234
+AqSolDB,scaffold,137,NumRotatableBonds,"(-inf, 1.0]",320
+AqSolDB,scaffold,137,NumRotatableBonds,"(1.0, 4.0]",367
+AqSolDB,scaffold,137,NumRotatableBonds,"(4.0, 8.0]",198
+AqSolDB,scaffold,137,NumRotatableBonds,"(8.0, inf]",80
+AqSolDB,scaffold,137,similarity,"(-inf, 0.25]",76
+AqSolDB,scaffold,137,similarity,"(0.25, 0.4]",395
+AqSolDB,scaffold,137,similarity,"(0.4, 0.55]",331
+AqSolDB,scaffold,137,similarity,"(0.55, 0.7]",118
+AqSolDB,scaffold,137,similarity,"(0.7, inf]",45
+AqSolDB,scaffold,137,SD,"(-inf, 0.0]",801
+AqSolDB,scaffold,137,SD,"(0.0, 0.1]",65
+AqSolDB,scaffold,137,SD,"(0.1, 0.5]",65
+AqSolDB,scaffold,137,SD,"(0.5, inf]",34
+AqSolDB,scaffold,137,fr_Al_OH,False,814
+AqSolDB,scaffold,137,fr_Al_OH,True,151
+AqSolDB,scaffold,137,fr_Ar_OH,False,903
+AqSolDB,scaffold,137,fr_Ar_OH,True,62
+AqSolDB,scaffold,137,fr_COO,False,889
+AqSolDB,scaffold,137,fr_COO,True,76
+AqSolDB,scaffold,137,fr_amide,False,742
+AqSolDB,scaffold,137,fr_amide,True,223
+AqSolDB,scaffold,137,fr_ester,False,814
+AqSolDB,scaffold,137,fr_ester,True,151
+AqSolDB,scaffold,137,fr_halogen,False,782
+AqSolDB,scaffold,137,fr_halogen,True,183
+AqSolDB,scaffold,137,charge,False,957
+AqSolDB,scaffold,137,charge,True,8
+AqSolDB,scaffold,137,components,False,890
+AqSolDB,scaffold,137,components,True,75
+AqSolDB,scaffold,137,stereo,Fully specified,88
+AqSolDB,scaffold,137,stereo,None detected,523
+AqSolDB,scaffold,137,stereo,Unspecified present,354
+AqSolDB,scaffold,137,source,A,292
+AqSolDB,scaffold,137,source,B,303
+AqSolDB,scaffold,137,source,C,186
+AqSolDB,scaffold,137,source,D,19
+AqSolDB,scaffold,137,source,E,16
+AqSolDB,scaffold,137,source,F,112
+AqSolDB,scaffold,137,source,G,24
+AqSolDB,scaffold,137,source,H,3
+AqSolDB,scaffold,137,source,I,10
+AqSolDB,scaffold,137,Group,G1,801
+AqSolDB,scaffold,137,Group,G2,19
+AqSolDB,scaffold,137,Group,G3,83
+AqSolDB,scaffold,137,Group,G4,15
+AqSolDB,scaffold,137,Group,G5,47
+AqSolDB,scaffold,137,repeat_sd,repeat SD <=0.5,130
+AqSolDB,scaffold,137,repeat_sd,repeat SD >0.5,34
+AqSolDB,scaffold,137,repeat_sd,single,801
+AqSolDB,scaffold,2026,actual,"(-inf, -6.0]",142
+AqSolDB,scaffold,2026,actual,"(-6.0, -4.0]",187
+AqSolDB,scaffold,2026,actual,"(-4.0, -2.0]",331
+AqSolDB,scaffold,2026,actual,"(-2.0, 0.0]",219
+AqSolDB,scaffold,2026,actual,"(0.0, inf]",86
+AqSolDB,scaffold,2026,MolWt,"(-inf, 150.0]",86
+AqSolDB,scaffold,2026,MolWt,"(150.0, 250.0]",279
+AqSolDB,scaffold,2026,MolWt,"(250.0, 400.0]",366
+AqSolDB,scaffold,2026,MolWt,"(400.0, 600.0]",141
+AqSolDB,scaffold,2026,MolWt,"(600.0, inf]",93
+AqSolDB,scaffold,2026,MolLogP,"(-inf, 0.0]",177
+AqSolDB,scaffold,2026,MolLogP,"(0.0, 2.0]",264
+AqSolDB,scaffold,2026,MolLogP,"(2.0, 4.0]",302
+AqSolDB,scaffold,2026,MolLogP,"(4.0, 6.0]",156
+AqSolDB,scaffold,2026,MolLogP,"(6.0, inf]",66
+AqSolDB,scaffold,2026,TPSA,"(-inf, 40.0]",301
+AqSolDB,scaffold,2026,TPSA,"(40.0, 80.0]",343
+AqSolDB,scaffold,2026,TPSA,"(80.0, 120.0]",154
+AqSolDB,scaffold,2026,TPSA,"(120.0, inf]",167
+AqSolDB,scaffold,2026,NumHDonors,"(-inf, 0.0]",388
+AqSolDB,scaffold,2026,NumHDonors,"(0.0, 1.0]",213
+AqSolDB,scaffold,2026,NumHDonors,"(1.0, 2.0]",212
+AqSolDB,scaffold,2026,NumHDonors,"(2.0, inf]",152
+AqSolDB,scaffold,2026,NumHAcceptors,"(-inf, 1.0]",149
+AqSolDB,scaffold,2026,NumHAcceptors,"(1.0, 3.0]",306
+AqSolDB,scaffold,2026,NumHAcceptors,"(3.0, 5.0]",257
+AqSolDB,scaffold,2026,NumHAcceptors,"(5.0, inf]",253
+AqSolDB,scaffold,2026,NumRotatableBonds,"(-inf, 1.0]",302
+AqSolDB,scaffold,2026,NumRotatableBonds,"(1.0, 4.0]",349
+AqSolDB,scaffold,2026,NumRotatableBonds,"(4.0, 8.0]",213
+AqSolDB,scaffold,2026,NumRotatableBonds,"(8.0, inf]",101
+AqSolDB,scaffold,2026,similarity,"(-inf, 0.25]",71
+AqSolDB,scaffold,2026,similarity,"(0.25, 0.4]",383
+AqSolDB,scaffold,2026,similarity,"(0.4, 0.55]",329
+AqSolDB,scaffold,2026,similarity,"(0.55, 0.7]",132
+AqSolDB,scaffold,2026,similarity,"(0.7, inf]",50
+AqSolDB,scaffold,2026,SD,"(-inf, 0.0]",801
+AqSolDB,scaffold,2026,SD,"(0.0, 0.1]",65
+AqSolDB,scaffold,2026,SD,"(0.1, 0.5]",66
+AqSolDB,scaffold,2026,SD,"(0.5, inf]",33
+AqSolDB,scaffold,2026,fr_Al_OH,False,826
+AqSolDB,scaffold,2026,fr_Al_OH,True,139
+AqSolDB,scaffold,2026,fr_Ar_OH,False,886
+AqSolDB,scaffold,2026,fr_Ar_OH,True,79
+AqSolDB,scaffold,2026,fr_COO,False,884
+AqSolDB,scaffold,2026,fr_COO,True,81
+AqSolDB,scaffold,2026,fr_amide,False,714
+AqSolDB,scaffold,2026,fr_amide,True,251
+AqSolDB,scaffold,2026,fr_ester,False,834
+AqSolDB,scaffold,2026,fr_ester,True,131
+AqSolDB,scaffold,2026,fr_halogen,False,749
+AqSolDB,scaffold,2026,fr_halogen,True,216
+AqSolDB,scaffold,2026,charge,False,960
+AqSolDB,scaffold,2026,charge,True,5
+AqSolDB,scaffold,2026,components,False,845
+AqSolDB,scaffold,2026,components,True,120
+AqSolDB,scaffold,2026,stereo,Fully specified,119
+AqSolDB,scaffold,2026,stereo,None detected,471
+AqSolDB,scaffold,2026,stereo,Unspecified present,375
+AqSolDB,scaffold,2026,source,A,364
+AqSolDB,scaffold,2026,source,B,304
+AqSolDB,scaffold,2026,source,C,132
+AqSolDB,scaffold,2026,source,D,14
+AqSolDB,scaffold,2026,source,E,27
+AqSolDB,scaffold,2026,source,F,96
+AqSolDB,scaffold,2026,source,G,14
+AqSolDB,scaffold,2026,source,H,2
+AqSolDB,scaffold,2026,source,I,12
+AqSolDB,scaffold,2026,Group,G1,801
+AqSolDB,scaffold,2026,Group,G2,24
+AqSolDB,scaffold,2026,Group,G3,95
+AqSolDB,scaffold,2026,Group,G4,9
+AqSolDB,scaffold,2026,Group,G5,36
+AqSolDB,scaffold,2026,repeat_sd,repeat SD <=0.5,131
+AqSolDB,scaffold,2026,repeat_sd,repeat SD >0.5,33
+AqSolDB,scaffold,2026,repeat_sd,single,801

@@ -1,0 +1,54 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.11.9",
+  "versions": {
+    "rdkit": "2026.9.2",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "matplotlib": "3.11.2",
+    "lightgbm": "4.7.0",
+    "torch": "2.11.0+cu128",
+    "torch-geometric": "2.8.1"
+  },
+  "config": {
+    "seeds": [
+      42,
+      137,
+      2026
+    ],
+    "splits": [
+      "random",
+      "scaffold"
+    ],
+    "dataset": "aqsoldb",
+    "alpha": 0.1,
+    "threads": 4,
+    "catboost": {
+      "iterations": 900,
+      "depth": 6,
+      "learning_rate": 0.055
+    },
+    "neural": {
+      "hidden": 64,
+      "layers": 3,
+      "dropout": 0.15,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "weight_decay": 0.0001,
+      "epochs": 55,
+      "patience": 10
+    }
+  },
+  "models": [
+    "CatBoost",
+    "LightGBM",
+    "GNN",
+    "Hybrid"
+  ],
+  "seeds": [
+    42
+  ],
+  "processed_sha256": "18cebc413ffb1f82e19dff17bbd8c4b9fe9c6f1218f5638664dc7af1a8bb7d83"
+}

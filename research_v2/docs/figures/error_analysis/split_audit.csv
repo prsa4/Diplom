@@ -1,0 +1,7 @@
+split,seed,train,validation,calibration,test,acyclic_test
+random,42,6759,966,965,965,234
+random,137,6759,966,965,965,240
+random,2026,6759,966,965,965,240
+scaffold,42,6759,966,965,965,0
+scaffold,137,6759,966,965,965,0
+scaffold,2026,6759,966,965,965,0

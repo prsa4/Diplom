@@ -1,0 +1,35 @@
+# From AqSolDB_Enriched.csv Enriched to AqSolDBc.csv
+
+- Either filter by the source column
+	'Source' == "AqSolDBc"
+
+OR
+
+- By the below filtering steps:
+	"AlertAtoms" == False
+	"AtomCount" > 1
+	"Composition" in ['None', 'mono-constituent']
+	"HasError" == "No"
+	"SD" < 0.5
+	"DuplicateSD" < 0.5
+
+# Description of the columns:
+Source: Found in AqSolDBc or not
+ID: Original ID from AqSolDB
+Name: Name of the compound
+SMILES: Original non-curated and standardized SMILES
+SmilesCurated: Standardized and curated SMILES
+ExperimentalLogS: Experimental Log Solubility obtain after curation.
+InChI
+InChIKey
+Composition: Subtance composition, either UVCB, mono-constituent, multi-constituents, None
+Origin: Either organic, organomettalic, NaN
+Dataset: Subset ID from AqSolDB
+HasError: Detain Yes or No an identified Error such as pH, cosolvent, etc
+ErrorType: Type of the identified error
+AtomCount: Number of atoms 
+AlertAtoms: Contains True or False any of the AlertAtoms defined for curation
+DuplicateGroup: ID used to regroup duplicate structures
+DuplicateSD: Std of the measurements for each unique structure
+DuplicateOccurrence: Number of measurement for each unique structure
+SD: Std of the experiment, original SD from AqSolDB 

@@ -1,0 +1,1 @@
+{"device": "NVIDIA GeForce RTX 3060", "torch": "2.11.0+cu128", "epochs": 30, "best_validation_rmse": 1.2434419387511155}

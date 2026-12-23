@@ -1,0 +1,13 @@
+split,ranking,n,possible,hits_at_1,hits_at_5
+random,CatBoost,32,10,10,10
+random,Consensus,32,10,10,10
+random,GNN,32,10,10,10
+random,Hybrid,32,10,10,10
+random,LightGBM,32,10,9,10
+random,Tanimoto,32,10,7,10
+scaffold,CatBoost,32,10,10,10
+scaffold,Consensus,32,10,10,10
+scaffold,GNN,32,10,10,10
+scaffold,Hybrid,32,10,10,10
+scaffold,LightGBM,32,10,9,10
+scaffold,Tanimoto,32,10,7,10

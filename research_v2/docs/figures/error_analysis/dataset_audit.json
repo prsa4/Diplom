@@ -1,0 +1,160 @@
+{
+  "stereo": {
+    "AqSolDB": {
+      "None detected": 6568,
+      "Unspecified present": 2615,
+      "Fully specified": 797
+    },
+    "AqSolDB carbon": {
+      "None detected": 6255,
+      "Unspecified present": 2603,
+      "Fully specified": 797
+    },
+    "OChem parsed": {
+      "None detected": 1376,
+      "Unspecified present": 874
+    },
+    "OChem retained": {
+      "None detected": 880,
+      "Unspecified present": 666
+    }
+  },
+  "screened": {
+    "source_rows": 2251,
+    "invalid_or_unclassifiable_structures": 1,
+    "missing_or_nonfinite_target": 0,
+    "without_carbon": 5,
+    "missing_inchi_connectivity": 0,
+    "overlap_among_usable": {
+      "aqsoldb": 689,
+      "esol": 115
+    },
+    "overlap_removed": 690,
+    "external_duplicate_rows_removed": 9,
+    "final_rows": 1546
+  },
+  "overlap_all_parsed": {
+    "canonical": {
+      "AqSolDB": 283,
+      "ESOL": 68
+    },
+    "connectivity": {
+      "AqSolDB": 298,
+      "ESOL": 68
+    },
+    "parent": {
+      "AqSolDB": 546,
+      "ESOL": 78
+    },
+    "inchi_connectivity": {
+      "AqSolDB": 693,
+      "ESOL": 115
+    }
+  },
+  "aq_rejected": [
+    {
+      "ID": "B-1579",
+      "Name": "3-methyl-n-oxidepyridine",
+      "SMILES": "CC1=CC=C[NH++]([O-])[CH-]1"
+    },
+    {
+      "ID": "B-1866",
+      "Name": "n-oxidenicotinic acid",
+      "SMILES": "OC(=O)C1=C[NH++]([O-])[CH-]C=C1"
+    }
+  ],
+  "exact_cross": {
+    "rows": 283,
+    "structures": 283,
+    "delta_median": 0.0,
+    "abs_median": 0.0019999999999997797,
+    "abs_p90": 1.13574,
+    "abs_ge1": 43,
+    "abs_ge2": 10
+  },
+  "descriptors_3d": [
+    "PMI1",
+    "PMI2",
+    "PMI3",
+    "NPR1",
+    "NPR2",
+    "RadiusOfGyration",
+    "InertialShapeFactor",
+    "Eccentricity",
+    "Asphericity",
+    "SpherocityIndex",
+    "PBF"
+  ],
+  "logs": {
+    "AqSolDB": {
+      "count": 9980.0,
+      "mean": -2.8904542574532766,
+      "std": 2.368024157556915,
+      "min": -13.1719,
+      "1%": -8.830756000000001,
+      "5%": -7.430123476905,
+      "50%": -2.61905,
+      "95%": 0.64,
+      "99%": 1.1073049999999995,
+      "max": 2.1376816201
+    },
+    "AqSolDB carbon": {
+      "count": 9655.0,
+      "mean": -2.8971456586038737,
+      "std": 2.341607480787391,
+      "min": -13.1719,
+      "1%": -8.803445998035999,
+      "5%": -7.41851947523,
+      "50%": -2.62,
+      "95%": 0.6035999999999992,
+      "99%": 1.0799475216639909,
+      "max": 2.1376816201
+    },
+    "ESOL records": {
+      "count": 1128.0,
+      "mean": -3.05010195035461,
+      "std": 2.096441210089345,
+      "min": -11.6,
+      "1%": -8.5892,
+      "5%": -7.0065,
+      "50%": -2.86,
+      "95%": 0.15,
+      "99%": 1.02,
+      "max": 1.58
+    },
+    "OChem parsed": {
+      "count": 2250.0,
+      "mean": -2.4990657759999997,
+      "std": 1.9975297833065682,
+      "min": -10.99,
+      "1%": -8.114989999999999,
+      "5%": -6.0,
+      "50%": -2.36,
+      "95%": 0.5706678499999963,
+      "99%": 1.007573599999994,
+      "max": 1.337
+    },
+    "OChem retained": {
+      "count": 1546.0,
+      "mean": -2.518935931435964,
+      "std": 2.0142580098645118,
+      "min": -10.99,
+      "1%": -8.68275,
+      "5%": -6.0446,
+      "50%": -2.3552999999999997,
+      "95%": 0.5445500000000001,
+      "99%": 0.9621,
+      "max": 1.32
+    }
+  },
+  "repeated_sd": {
+    "count": 2236.0,
+    "mean": 0.30110592215851933,
+    "std": 0.4190593292649156,
+    "min": 0.0050000000000000044,
+    "25%": 0.04362526081589412,
+    "50%": 0.13193756445782578,
+    "75%": 0.39714856908237683,
+    "max": 3.8701451360749384
+  }
+}

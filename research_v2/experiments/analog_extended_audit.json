@@ -1,0 +1,43 @@
+{
+  "AZ_deposited": 1763,
+  "AZ_interior_values": 1743,
+  "Biogen_measured": 2173,
+  "Biogen_after_floor": 2169,
+  "formula_groups_with_incomplete_tautomer_screen": 31,
+  "valid_organic_rows": {
+    "AstraZeneca equilibrium pH 7.4": 1741,
+    "Biogen kinetic pH 6.8": 2160,
+    "BigSolDB new water series": 42
+  },
+  "rows_after_excluding_prior": {
+    "AstraZeneca equilibrium pH 7.4": 1645,
+    "Biogen kinetic pH 6.8": 2116,
+    "BigSolDB new water series": 42
+  },
+  "final_molecules": {
+    "AstraZeneca equilibrium pH 7.4": 1569,
+    "BigSolDB new water series": 26,
+    "Biogen kinetic pH 6.8": 2103
+  },
+  "final_measurement_rows": {
+    "AstraZeneca equilibrium pH 7.4": 1569,
+    "BigSolDB new water series": 42,
+    "Biogen kinetic pH 6.8": 2103
+  },
+  "final_series": {
+    "AstraZeneca equilibrium pH 7.4": 1,
+    "BigSolDB new water series": 40,
+    "Biogen kinetic pH 6.8": 1
+  },
+  "selected_pairs": {
+    "AstraZeneca equilibrium pH 7.4": 461,
+    "BigSolDB new water series": 1,
+    "Biogen kinetic pH 6.8": 160
+  },
+  "raw_input_sha256": {
+    "az_0.json": "0e37fa7b22d8bcf0e09a631a101c1f855818310a45042996c4ac3f3df478e8f2",
+    "az_1000.json": "950f7bc4b0618521ee404777ba547bcea5afaeb95a38edd4a988dd472d63b213",
+    "biogen.csv": "2cfabc2667740c224487876c33b23124159ef43294e0f9e4d926cb6276c95a3b"
+  },
+  "unique_test_molecules": 3698
+}

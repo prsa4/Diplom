@@ -1,0 +1,82 @@
+{
+  "models": [
+    "CatBoost",
+    "LightGBM",
+    "Hybrid"
+  ],
+  "alpha": 0.1,
+  "runs": {
+    "random/42": {
+      "radius": 1.5070247332196351,
+      "n": 965,
+      "signature": {
+        "split.csv": "d6b532b13e4f795ec95b930283a5ec34076429e80456bc757cdbffbd323ec376",
+        "CatBoost.joblib": "be9152bef03515c430f72022fbbfd2f49e0d9fcefa41a9b929f8a9ce614f919a",
+        "LightGBM.joblib": "08fcbc3bc6c6456d789ab62fac717282f5b6ef0cd585276bc70c1c2a4415efa3",
+        "Hybrid.pt": "4a648d2e2779bec2198d3ce10d166b5dbebd6d1f6efe9299c0d31443ffe9fe61",
+        "Hybrid_transform.joblib": "501b6c22b8b22b405ebcd71354949988a0dc74082de17b766489b3969463514f",
+        "aqsoldb.csv": "18cebc413ffb1f82e19dff17bbd8c4b9fe9c6f1218f5638664dc7af1a8bb7d83"
+      }
+    },
+    "random/137": {
+      "radius": 1.3878929971452805,
+      "n": 965,
+      "signature": {
+        "split.csv": "c779d23d4e03033066d2c0b7e66d1c457203ea56b89d5396972e06e9c4705c4b",
+        "CatBoost.joblib": "f417c39eb59043058bcb3e114fede15d136fe0d002fac11a102cbdab5c82d719",
+        "LightGBM.joblib": "383bfe613ade5eae504077796a80d2340c502677999f9fc0593705a4876173b9",
+        "Hybrid.pt": "1ad88d689738e5b50e8b490fd6d29d025043f857e059806f045f7705c7c88a8d",
+        "Hybrid_transform.joblib": "78f5c692a3f7acf5add1284659e5cfda82486c586dc494de97ed035d55af48dd",
+        "aqsoldb.csv": "18cebc413ffb1f82e19dff17bbd8c4b9fe9c6f1218f5638664dc7af1a8bb7d83"
+      }
+    },
+    "random/2026": {
+      "radius": 1.5725833432312326,
+      "n": 965,
+      "signature": {
+        "split.csv": "f41a279cc1ab473c389dcda37db525f27cb2eea1ca7544da9309248a037f0cf5",
+        "CatBoost.joblib": "8ec6cc66e9b923ddf2487452a413047e6da0571451b338094ac750d99ce9715f",
+        "LightGBM.joblib": "c8c136c6b5b33b487eb6a32926af2732e199006d5ff8a8619201020f692500a4",
+        "Hybrid.pt": "3bbfbd9c8ec39e2f0b62f914d8b0c3bce072f1be0783c234f9d8c01f01a1841d",
+        "Hybrid_transform.joblib": "9be59e9736894e37fc7a793ec79433ac3dc4393493efe435d6ec9a2af1daf8f4",
+        "aqsoldb.csv": "18cebc413ffb1f82e19dff17bbd8c4b9fe9c6f1218f5638664dc7af1a8bb7d83"
+      }
+    },
+    "scaffold/42": {
+      "radius": 1.7996802886621555,
+      "n": 965,
+      "signature": {
+        "split.csv": "5fecdd6200822c6823efc76ad61b5722c3f6dc41a0ea7a9d5343d638493d4e65",
+        "CatBoost.joblib": "8ffe8972402cf33974b84a15876a1d3090a7564160fd3b8bdf1406ebfd7f9cba",
+        "LightGBM.joblib": "654798bda8162ccf6ed364d7245fee620af3f1c799551201b32720103c3ac18d",
+        "Hybrid.pt": "daad8bdfaecb2dd409b84f5ab4cbcff1caa29f4043ffedb16ec4d4700aeb2914",
+        "Hybrid_transform.joblib": "6624a4c65ac4839726bc7d1b374c0a1bcb13facaa17f291a2ce1e999420fd3a8",
+        "aqsoldb.csv": "18cebc413ffb1f82e19dff17bbd8c4b9fe9c6f1218f5638664dc7af1a8bb7d83"
+      }
+    },
+    "scaffold/137": {
+      "radius": 1.7563084220221405,
+      "n": 965,
+      "signature": {
+        "split.csv": "712a2b01d940561e1da4d19897b04dd32048d43803f0a55a4bfa2065a117770b",
+        "CatBoost.joblib": "c618e9622100d60550abc86fb3b323c81fcb041d11ffdac2686f151c5a709138",
+        "LightGBM.joblib": "e1e1d5c4f7f5870065f3358888158de4620a5699c585485832afe71392e70084",
+        "Hybrid.pt": "6391ed7331aeb296401f1fbc8a1877a325d4993056ddd8ad1eed2df028763ba4",
+        "Hybrid_transform.joblib": "67892d36bb715064ec18cc375e8794c0fcf67ee0deaaae2d215d8884024b798f",
+        "aqsoldb.csv": "18cebc413ffb1f82e19dff17bbd8c4b9fe9c6f1218f5638664dc7af1a8bb7d83"
+      }
+    },
+    "scaffold/2026": {
+      "radius": 1.9155563656941463,
+      "n": 965,
+      "signature": {
+        "split.csv": "fa4506042e3d5e4bc581dc3c505e01c89673dcd1da52f96094022e3e0ac80d77",
+        "CatBoost.joblib": "1485358678f45da18e32ea9f565f48091645de7e5e596366a2578f21156f370d",
+        "LightGBM.joblib": "336ff82aa4c3b95c2b2387a6bd467b1c83c5be08c7580136cdf2d06ae96ab163",
+        "Hybrid.pt": "2878dc4693b2a11848139ff843029277a8defbe500400720bf9a396aee4df8f4",
+        "Hybrid_transform.joblib": "4325d9f316a3ecf29f411bea2c2b60f2441bacb18ad778ac0a39279d4b4d1702",
+        "aqsoldb.csv": "18cebc413ffb1f82e19dff17bbd8c4b9fe9c6f1218f5638664dc7af1a8bb7d83"
+      }
+    }
+  }
+}

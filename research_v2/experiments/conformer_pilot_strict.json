@@ -1,0 +1,56 @@
+{
+  "split": "scaffold",
+  "seed": 42,
+  "populations": {
+    "train": {
+      "eligible": 4579,
+      "sampled": 1200,
+      "retained": 1200
+    },
+    "validation": {
+      "eligible": 533,
+      "sampled": 200,
+      "retained": 199
+    },
+    "test": {
+      "eligible": 536,
+      "sampled": 250,
+      "retained": 250
+    }
+  },
+  "criteria": {
+    "max_heavy_atoms": 35,
+    "components": 1,
+    "net_charge": 0,
+    "all_detected_stereo_elements_specified": true,
+    "atomic_numbers": [
+      1,
+      6,
+      7,
+      8,
+      9,
+      15,
+      16,
+      17,
+      35,
+      53
+    ],
+    "radicals": false
+  },
+  "conformers": {
+    "method": "ETKDGv3",
+    "max_per_structure": 3,
+    "enforce_chirality": true,
+    "aggregation": "unweighted mean"
+  },
+  "2D": {
+    "mae": 0.794441395267216,
+    "rmse": 1.064011426655763,
+    "r2": 0.763820762109218
+  },
+  "2D+3D": {
+    "mae": 0.8275890789756551,
+    "rmse": 1.0864158720029062,
+    "r2": 0.7537697893870694
+  }
+}

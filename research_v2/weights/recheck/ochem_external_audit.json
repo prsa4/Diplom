@@ -1,0 +1,23 @@
+{
+  "source_rows": 2251,
+  "invalid_or_unclassifiable_structures": 1,
+  "missing_or_nonfinite_target": 0,
+  "without_carbon": 5,
+  "missing_inchi_connectivity": 0,
+  "overlap_among_usable": {
+    "aqsoldb": 689,
+    "esol": 115
+  },
+  "overlap_removed": 690,
+  "external_duplicate_rows_removed": 9,
+  "final_rows": 1546,
+  "source_doi": "10.57745/USDYEA",
+  "sha256": "9aac87fbd70008212a43e88340ba3c42497663a415fc9bca7c43eb7887534187",
+  "endpoint": "Author-curated thermodynamic water logS around pH 7 (\u00b11); no per-row protocol in this file.",
+  "overlap_keys": [
+    "canonical",
+    "connectivity",
+    "parent",
+    "inchi_connectivity"
+  ]
+}

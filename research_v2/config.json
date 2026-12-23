@@ -1,0 +1,12 @@
+{
+  "seeds": [42, 137, 2026],
+  "splits": ["random", "scaffold"],
+  "dataset": "aqsoldb",
+  "alpha": 0.1,
+  "threads": 4,
+  "catboost": {"iterations": 900, "depth": 6, "learning_rate": 0.055},
+  "neural": {
+    "hidden": 64, "layers": 3, "dropout": 0.15, "learning_rate": 0.001,
+    "batch_size": 128, "weight_decay": 0.0001, "epochs": 55, "patience": 10
+  }
+}

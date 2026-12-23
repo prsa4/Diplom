@@ -1,0 +1,21 @@
+dataset,key,groups,rows,conflict_gt_1e_minus_8,spread_ge1,largest_spread
+AqSolDB,canonical,0,0,0,0,
+AqSolDB,connectivity,257,547,237,20,2.3997
+AqSolDB,parent,507,1345,487,165,9.6785833
+AqSolDB,inchi_connectivity,516,1363,496,171,9.6785833
+AqSolDB carbon,canonical,0,0,0,0,
+AqSolDB carbon,connectivity,257,547,237,20,2.3997
+AqSolDB carbon,parent,459,1114,439,124,9.4813916
+AqSolDB carbon,inchi_connectivity,468,1132,448,130,9.4813916
+ESOL records,canonical,11,22,6,1,1.03
+ESOL records,connectivity,13,26,6,1,1.03
+ESOL records,parent,13,26,6,1,1.03
+ESOL records,inchi_connectivity,13,26,6,1,1.03
+OChem parsed,canonical,0,0,0,0,
+OChem parsed,connectivity,0,0,0,0,
+OChem parsed,parent,22,52,20,11,3.7333
+OChem parsed,inchi_connectivity,69,156,51,15,3.7333
+OChem retained,canonical,0,0,0,0,
+OChem retained,connectivity,0,0,0,0,
+OChem retained,parent,0,0,0,0,
+OChem retained,inchi_connectivity,0,0,0,0,

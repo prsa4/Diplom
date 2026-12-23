@@ -1,0 +1,564 @@
+[
+  {
+    "doi": "10.1002/minf.201000061",
+    "title": "Best Practices for QSAR Model Development, Validation, and Exploitation",
+    "authors": [
+      "Alexander Tropsha"
+    ],
+    "year": 2010,
+    "venue": "Molecular Informatics",
+    "volume": "29",
+    "issue": "6-7",
+    "page": "476-488",
+    "article": null
+  },
+  {
+    "doi": "10.1007/s10822-026-00854-x",
+    "title": "A round-robin exercise for the precise prediction of aqueous solubility of organic chemicals using chemometric, machine learning, and stacking ensemble of deep learning models",
+    "authors": [
+      "Arkaprava Banerjee",
+      "Vinay Kumar",
+      "Shubha Das",
+      "Prodipta Bhattacharyya",
+      "Probir Kumar Ojha",
+      "Indrasis Dasgupta",
+      "Shovanlal Gayen",
+      "Yogendra Chandra",
+      "Partha Pratim Roy",
+      "Siyun Yang",
+      "Lu Li",
+      "Supratik Kar",
+      "Jyotsna Bhat-Ambure",
+      "Pravin Ambure",
+      "Kunal Roy"
+    ],
+    "year": 2026,
+    "venue": "Journal of Computer-Aided Molecular Design",
+    "volume": "40",
+    "issue": "1",
+    "page": null,
+    "article": "143"
+  },
+  {
+    "doi": "10.1016/j.ijpharm.2018.01.044",
+    "title": "Computational prediction of drug solubility in water-based systems: Qualitative and quantitative approaches used in the current drug discovery and development setting",
+    "authors": [
+      "Christel A.S. Bergström",
+      "Per Larsson"
+    ],
+    "year": 2018,
+    "venue": "International Journal of Pharmaceutics",
+    "volume": "540",
+    "issue": "1-2",
+    "page": "185-193",
+    "article": null
+  },
+  {
+    "doi": "10.1021/acs.jcim.1c00331",
+    "title": "SolTranNet–A Machine Learning Tool for Fast Aqueous Solubility Prediction",
+    "authors": [
+      "Paul G. Francoeur",
+      "David R. Koes"
+    ],
+    "year": 2021,
+    "venue": "Journal of Chemical Information and Modeling",
+    "volume": "61",
+    "issue": "6",
+    "page": "2530-2536",
+    "article": null
+  },
+  {
+    "doi": "10.1021/acs.jcim.2c01189",
+    "title": "Blinded Predictions and Post Hoc Analysis of the Second Solubility Challenge Data: Exploring Training Data and Feature Set Selection for Machine and Deep Learning Models",
+    "authors": [
+      "Jonathan G. M. Conn",
+      "James W. Carter",
+      "Justin J. A. Conn",
+      "Vigneshwari Subramanian",
+      "Andrew Baxter",
+      "Ola Engkvist",
+      "Antonio Llinas",
+      "Ekaterina L. Ratkova",
+      "Stephen D. Pickett",
+      "James L. McDonagh",
+      "David S. Palmer"
+    ],
+    "year": 2023,
+    "venue": "Journal of Chemical Information and Modeling",
+    "volume": "63",
+    "issue": "4",
+    "page": "1099-1113",
+    "article": null
+  },
+  {
+    "doi": "10.1021/acs.jcim.5b00654",
+    "title": "Better Informed Distance Geometry: Using What We Know To Improve Conformation Generation",
+    "authors": [
+      "Sereina Riniker",
+      "Gregory A. Landrum"
+    ],
+    "year": 2015,
+    "venue": "Journal of Chemical Information and Modeling",
+    "volume": "55",
+    "issue": "12",
+    "page": "2562-2574",
+    "article": null
+  },
+  {
+    "doi": "10.1021/acs.jcim.9b00237",
+    "title": "Analyzing Learned Molecular Representations for Property Prediction",
+    "authors": [
+      "Kevin Yang",
+      "Kyle Swanson",
+      "Wengong Jin",
+      "Connor Coley",
+      "Philipp Eiden",
+      "Hua Gao",
+      "Angel Guzman-Perez",
+      "Timothy Hopper",
+      "Brian Kelley",
+      "Miriam Mathea",
+      "Andrew Palmer",
+      "Volker Settels",
+      "Tommi Jaakkola",
+      "Klavs Jensen",
+      "Regina Barzilay"
+    ],
+    "year": 2019,
+    "venue": "Journal of Chemical Information and Modeling",
+    "volume": "59",
+    "issue": "8",
+    "page": "3370-3388",
+    "article": null
+  },
+  {
+    "doi": "10.1021/acs.jcim.9b00345",
+    "title": "Solubility Challenge Revisited after Ten Years, with Multilab Shake-Flask Data, Using Tight (SD ∼ 0.17 log) and Loose (SD ∼ 0.62 log) Test Sets",
+    "authors": [
+      "Antonio Llinas",
+      "Alex Avdeef"
+    ],
+    "year": 2019,
+    "venue": "Journal of Chemical Information and Modeling",
+    "volume": "59",
+    "issue": "6",
+    "page": "3036-3040",
+    "article": null
+  },
+  {
+    "doi": "10.1021/acs.molpharmaceut.4c00685",
+    "title": "Effect of Data Quality and Data Quantity on the Estimation of Intrinsic Solubility: Analysis Based on a Single-Source Data Set",
+    "authors": [
+      "Jiaxi Zhao",
+      "Eline Hermans",
+      "Kia Sepassi",
+      "Christophe Tistaert",
+      "Christel A. S. Bergström",
+      "Mazen Ahmad",
+      "Per Larsson"
+    ],
+    "year": 2024,
+    "venue": "Molecular Pharmaceutics",
+    "volume": "21",
+    "issue": "10",
+    "page": "5261-5271",
+    "article": null
+  },
+  {
+    "doi": "10.1021/acsomega.4c06163",
+    "title": "Revisiting the Application of Machine Learning Approaches in Predicting Aqueous Solubility",
+    "authors": [
+      "Tianyuan Zheng",
+      "John B. O. Mitchell",
+      "Simon Dobson"
+    ],
+    "year": 2024,
+    "venue": "ACS Omega",
+    "volume": "9",
+    "issue": "32",
+    "page": "35209-35222",
+    "article": null
+  },
+  {
+    "doi": "10.1021/ci00057a005",
+    "title": "SMILES, a chemical language and information system. 1. Introduction to methodology and encoding rules",
+    "authors": [
+      "David Weininger"
+    ],
+    "year": 1988,
+    "venue": "Journal of Chemical Information and Computer Sciences",
+    "volume": "28",
+    "issue": "1",
+    "page": "31-36",
+    "article": null
+  },
+  {
+    "doi": "10.1021/ci034243x",
+    "title": "ESOL:  Estimating Aqueous Solubility Directly from Molecular Structure",
+    "authors": [
+      "John S. Delaney"
+    ],
+    "year": 2004,
+    "venue": "Journal of Chemical Information and Computer Sciences",
+    "volume": "44",
+    "issue": "3",
+    "page": "1000-1005",
+    "article": null
+  },
+  {
+    "doi": "10.1021/ci100050t",
+    "title": "Extended-Connectivity Fingerprints",
+    "authors": [
+      "David Rogers",
+      "Mathew Hahn"
+    ],
+    "year": 2010,
+    "venue": "Journal of Chemical Information and Modeling",
+    "volume": "50",
+    "issue": "5",
+    "page": "742-754",
+    "article": null
+  },
+  {
+    "doi": "10.1021/ci800058v",
+    "title": "Solubility Challenge: Can You Predict Solubilities of 32 Molecules Using a Database of 100 Reliable Measurements?",
+    "authors": [
+      "Antonio Llinàs",
+      "Robert C. Glen",
+      "Jonathan M. Goodman"
+    ],
+    "year": 2008,
+    "venue": "Journal of Chemical Information and Modeling",
+    "volume": "48",
+    "issue": "7",
+    "page": "1289-1303",
+    "article": null
+  },
+  {
+    "doi": "10.1021/ci990307l",
+    "title": "Prediction of Physicochemical Parameters by Atomic Contributions",
+    "authors": [
+      "Scott A. Wildman",
+      "Gordon M. Crippen"
+    ],
+    "year": 1999,
+    "venue": "Journal of Chemical Information and Computer Sciences",
+    "volume": "39",
+    "issue": "5",
+    "page": "868-873",
+    "article": null
+  },
+  {
+    "doi": "10.1021/jacs.2c01768",
+    "title": "Predicting Solubility Limits of Organic Solutes for a Wide Range of Solvents and Temperatures",
+    "authors": [
+      "Florence H. Vermeire",
+      "Yunsie Chung",
+      "William H. Green"
+    ],
+    "year": 2022,
+    "venue": "Journal of the American Chemical Society",
+    "volume": "144",
+    "issue": "24",
+    "page": "10785-10797",
+    "article": null
+  },
+  {
+    "doi": "10.1021/jm000942e",
+    "title": "Fast Calculation of Molecular Polar Surface Area as a Sum of Fragment-Based Contributions and Its Application to the Prediction of Drug Transport Properties",
+    "authors": [
+      "Peter Ertl",
+      "Bernhard Rohde",
+      "Paul Selzer"
+    ],
+    "year": 2000,
+    "venue": "Journal of Medicinal Chemistry",
+    "volume": "43",
+    "issue": "20",
+    "page": "3714-3717",
+    "article": null
+  },
+  {
+    "doi": "10.1021/jm9602928",
+    "title": "The Properties of Known Drugs. 1. Molecular Frameworks",
+    "authors": [
+      "Guy W. Bemis",
+      "Mark A. Murcko"
+    ],
+    "year": 1996,
+    "venue": "Journal of Medicinal Chemistry",
+    "volume": "39",
+    "issue": "15",
+    "page": "2887-2893",
+    "article": null
+  },
+  {
+    "doi": "10.1021/mp500103r",
+    "title": "Is Experimental Data Quality the Limiting Factor in Predicting the Aqueous Solubility of Druglike Molecules?",
+    "authors": [
+      "David S. Palmer",
+      "John B. O. Mitchell"
+    ],
+    "year": 2014,
+    "venue": "Molecular Pharmaceutics",
+    "volume": "11",
+    "issue": "8",
+    "page": "2962-2972",
+    "article": null
+  },
+  {
+    "doi": "10.1023/A:1010933404324",
+    "title": "Random Forests",
+    "authors": [
+      "Leo Breiman"
+    ],
+    "year": 2001,
+    "venue": "Machine Learning",
+    "volume": "45",
+    "issue": "1",
+    "page": "5-32",
+    "article": null
+  },
+  {
+    "doi": "10.1038/s41467-025-58606-8",
+    "title": "Data splitting to avoid information leakage with DataSAIL",
+    "authors": [
+      "Roman Joeres",
+      "David B. Blumenthal",
+      "Olga V. Kalinina"
+    ],
+    "year": 2025,
+    "venue": "Nature Communications",
+    "volume": "16",
+    "issue": "1",
+    "page": null,
+    "article": "3337"
+  },
+  {
+    "doi": "10.1038/s41597-019-0151-1",
+    "title": "AqSolDB, a curated reference set of aqueous solubility and 2D descriptors for a diverse set of compounds",
+    "authors": [
+      "Murat Cihan Sorkun",
+      "Abhishek Khetan",
+      "Süleyman Er"
+    ],
+    "year": 2019,
+    "venue": "Scientific Data",
+    "volume": "6",
+    "issue": "1",
+    "page": null,
+    "article": "143"
+  },
+  {
+    "doi": "10.1038/s41597-022-01288-4",
+    "title": "GEOM, energy-annotated molecular conformations for property prediction and molecular generation",
+    "authors": [
+      "Simon Axelrod",
+      "Rafael Gómez-Bombarelli"
+    ],
+    "year": 2022,
+    "venue": "Scientific Data",
+    "volume": "9",
+    "issue": "1",
+    "page": null,
+    "article": "185"
+  },
+  {
+    "doi": "10.1038/s41597-024-03105-6",
+    "title": "Will we ever be able to accurately predict solubility?",
+    "authors": [
+      "P. Llompart",
+      "C. Minoletti",
+      "S. Baybekov",
+      "D. Horvath",
+      "G. Marcou",
+      "A. Varnek"
+    ],
+    "year": 2024,
+    "venue": "Scientific Data",
+    "volume": "11",
+    "issue": "1",
+    "page": null,
+    "article": "303"
+  },
+  {
+    "doi": "10.1038/s41597-025-05559-8",
+    "title": "BigSolDB 2.0, dataset of solubility values for organic compounds in different solvents at various temperatures",
+    "authors": [
+      "Lev Krasnov",
+      "Dmitry Malikov",
+      "Marina Kiseleva",
+      "Sergei Tatarin",
+      "Sergey Sosnin",
+      "Stanislav Bezzubov"
+    ],
+    "year": 2025,
+    "venue": "Scientific Data",
+    "volume": "12",
+    "issue": "1",
+    "page": null,
+    "article": "1236"
+  },
+  {
+    "doi": "10.1038/s41598-026-65722-y",
+    "title": "Integrating molecular descriptors and fingerprints via meta-learning for aqueous solubility prediction",
+    "authors": [
+      "Waqar Ahmad",
+      "Muhannad Dehni",
+      "Rida Arshad",
+      "Myunghum Park",
+      "Hilal Tayara",
+      "Ki-Duk Song"
+    ],
+    "year": 2026,
+    "venue": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "page": null,
+    "article": "38442"
+  },
+  {
+    "doi": "10.1038/s42256-019-0138-9",
+    "title": "From local explanations to global understanding with explainable AI for trees",
+    "authors": [
+      "Scott M. Lundberg",
+      "Gabriel Erion",
+      "Hugh Chen",
+      "Alex DeGrave",
+      "Jordan M. Prutkin",
+      "Bala Nair",
+      "Ronit Katz",
+      "Jonathan Himmelfarb",
+      "Nisha Bansal",
+      "Su-In Lee"
+    ],
+    "year": 2020,
+    "venue": "Nature Machine Intelligence",
+    "volume": "2",
+    "issue": "1",
+    "page": "56-67",
+    "article": null
+  },
+  {
+    "doi": "10.1039/C7SC02664A",
+    "title": "MoleculeNet: a benchmark for molecular machine learning",
+    "authors": [
+      "Zhenqin Wu",
+      "Bharath Ramsundar",
+      "Evan N. Feinberg",
+      "Joseph Gomes",
+      "Caleb Geniesse",
+      "Aneesh S. Pappu",
+      "Karl Leswing",
+      "Vijay Pande"
+    ],
+    "year": 2018,
+    "venue": "Chemical Science",
+    "volume": "9",
+    "issue": "2",
+    "page": "513-530",
+    "article": null
+  },
+  {
+    "doi": "10.1080/00319104.2026.2727897",
+    "title": "A scaffold-aware reporting protocol for reliable aqueous solubility prediction using the Estimated SOLubility (ESOL) benchmark",
+    "authors": [
+      "Huyu Zheng",
+      "Lei Ju",
+      "Haolong Hong"
+    ],
+    "year": 2026,
+    "venue": "Physics and Chemistry of Liquids",
+    "volume": null,
+    "issue": null,
+    "page": "1-18",
+    "article": null
+  },
+  {
+    "doi": "10.1080/00401706.1970.10488634",
+    "title": "Ridge Regression: Biased Estimation for Nonorthogonal Problems",
+    "authors": [
+      "Arthur E. Hoerl",
+      "Robert W. Kennard"
+    ],
+    "year": 1970,
+    "venue": "Technometrics",
+    "volume": "12",
+    "issue": "1",
+    "page": "55-67",
+    "article": null
+  },
+  {
+    "doi": "10.1145/2939672.2939785",
+    "title": "XGBoost",
+    "authors": [
+      "Tianqi Chen",
+      "Carlos Guestrin"
+    ],
+    "year": 2016,
+    "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "volume": null,
+    "issue": null,
+    "page": "785-794",
+    "article": null
+  },
+  {
+    "doi": "10.1186/s13321-025-01000-9",
+    "title": "Prediction of the water solubility by a graph convolutional-based neural network on a highly curated dataset",
+    "authors": [
+      "Nadin Ulrich",
+      "Karsten Voigt",
+      "Anton Kudria",
+      "Alexander Böhme",
+      "Ralf-Uwe Ebert"
+    ],
+    "year": 2025,
+    "venue": "Journal of Cheminformatics",
+    "volume": "17",
+    "issue": "1",
+    "page": null,
+    "article": "55"
+  },
+  {
+    "doi": "10.1561/2200000101",
+    "title": "Conformal Prediction: A Gentle Introduction",
+    "authors": [
+      "Anastasios N. Angelopoulos",
+      "Stephen Bates"
+    ],
+    "year": 2023,
+    "venue": "Foundations and Trends® in Machine Learning",
+    "volume": "16",
+    "issue": "4",
+    "page": "494-591",
+    "article": null
+  },
+  {
+    "doi": "10.3390/molecules29010019",
+    "title": "Extreme Gradient Boosting Combined with Conformal Predictors for Informative Solubility Estimation",
+    "authors": [
+      "Ozren Jovic",
+      "Rabah Mouras"
+    ],
+    "year": 2023,
+    "venue": "Molecules",
+    "volume": "29",
+    "issue": "1",
+    "page": "19",
+    "article": null
+  },
+  {
+    "doi": "10.5599/admet.794",
+    "title": "Can small drugs predict the intrinsic aqueous solubility of ‘beyond Rule of 5’ big drugs?",
+    "authors": [
+      "Alex Avdeef",
+      "Manfred Kansy"
+    ],
+    "year": 2020,
+    "venue": "ADMET and DMPK",
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "article": null
+  }
+]

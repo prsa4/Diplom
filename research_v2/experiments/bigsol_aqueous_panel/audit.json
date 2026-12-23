@@ -1,0 +1,70 @@
+{
+  "water": {
+    "rows": 7577,
+    "solute_smiles": 780
+  },
+  "ambient": {
+    "rows": 826,
+    "solute_smiles": 672
+  },
+  "dilute": {
+    "rows": 696,
+    "solute_smiles": 555
+  },
+  "documented_protocol": {
+    "rows": 685,
+    "solute_smiles": 546
+  },
+  "neutral_organic": {
+    "rows": 624,
+    "solute_smiles": 493
+  },
+  "form_eligible": {
+    "rows": 609,
+    "solute_smiles": 480
+  },
+  "retained_measurements": {
+    "rows": 295,
+    "solute_smiles": 251
+  },
+  "overlap_counts": {
+    "AqSolDB": 305,
+    "ESOL": 65,
+    "OChemUnseen": 66,
+    "OChemCurated": 277
+  },
+  "overlap_union": 311,
+  "ambiguous_rows": 3,
+  "final_molecules": 251,
+  "final_publications": 261,
+  "measurement_methods": {
+    "hplc_static": 151,
+    "uv_vis_static": 68,
+    "gravimetric_static": 46,
+    "laser_synthetic": 24,
+    "thermogravimetric_static": 3,
+    "laser_dynamic": 2,
+    "other": 1
+  },
+  "phase_checked_rows": 160,
+  "input_md5": {
+    "BigSolDBv2.2.csv": "a1e12ae9575319ac4f89fea6a63a6422",
+    "BigSolDBv2.2_methods.csv": "4e7a688055d0e8ebf4c8c3a202b29b7c",
+    "BigSolDBv2.2_solid_forms.csv": "3a077abad5373f52341f7915a9a38757"
+  },
+  "analog_ranking": {
+    "same_publication_pairs": 106,
+    "similarity_gte_0_4": 40,
+    "similarity_gte_0_4_and_gap_gte_1": 16,
+    "random_CatBoost_prediction_correct": 14,
+    "random_GNN_prediction_correct": 15,
+    "random_Hybrid_prediction_correct": 15,
+    "random_LightGBM_prediction_correct": 13,
+    "random_Consensus_prediction_correct": 14,
+    "scaffold_CatBoost_prediction_correct": 16,
+    "scaffold_GNN_prediction_correct": 15,
+    "scaffold_Hybrid_prediction_correct": 15,
+    "scaffold_LightGBM_prediction_correct": 13,
+    "scaffold_Consensus_prediction_correct": 15
+  }
+}

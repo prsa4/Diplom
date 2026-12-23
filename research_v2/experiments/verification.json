@@ -1,0 +1,33 @@
+{
+  "metrics_checked": 48,
+  "splits_checked": 6,
+  "inference": [
+    {
+      "split": "random",
+      "models": [
+        "CatBoost",
+        "GNN",
+        "Hybrid"
+      ],
+      "analogs": 5
+    },
+    {
+      "split": "scaffold",
+      "models": [
+        "CatBoost",
+        "GNN",
+        "Hybrid"
+      ],
+      "analogs": 5
+    }
+  ],
+  "catboost_repeat_random_42_max_abs_difference": 0.0,
+  "resume_seed_42_neural_prediction_files_identical": 4,
+  "streamlit": {
+    "valid_smiles": true,
+    "invalid_smiles": true,
+    "predictions": 3,
+    "analog_rows": 5,
+    "csv_download_controls": 2
+  }
+}
